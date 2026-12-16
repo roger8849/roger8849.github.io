@@ -1,37 +1,29 @@
-## Welcome to GitHub Pages
+# Roger Steven Ramírez Espejo — GitHub Pages Profile
 
-You can use the [editor on GitHub](https://github.com/roger8849/roger8849.github.io/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
+Static personal website showcasing the professional engineering leadership, cloud architecture, and academic research profile of **Roger Steven Ramírez Espejo**, hosted at [https://roger8849.github.io](https://roger8849.github.io).
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## Structure
 
-### Markdown
+- `index.html` — Semantic HTML5 profile (Executive Overview, Experience, Doctoral Research & Education, Engineering Systems, Publications & Credentials, Contact)
+- `styles/index.css` — Responsive Vanilla CSS design system with light/dark reading modes and print stylesheet
+- `scripts/main.js` — Progressive-enhancement UI interactions (theme toggle, scroll progress, systems domain filter, BibTeX & email clipboard copy)
+- `assets/favicon.svg` — Minimal typographic monogram icon
+- `.nojekyll` — Disables Jekyll preprocessing on GitHub Pages for direct static hosting
+- `robots.txt` & `sitemap.xml` — Search engine indexing metadata
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+## Local Preview
 
-```markdown
-Syntax highlighted code block
-
-# Header 1
-## Header 2
-### Header 3
-
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
+```bash
+python3 -m http.server 8000
 ```
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+Then open `http://localhost:8000` in your browser.
 
-### Jekyll Themes
+## Deployment (GitHub Pages)
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/roger8849/roger8849.github.io/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+1. Push this directory's contents to the `main` branch of `github.com/roger8849/roger8849.github.io`.
+2. In the repository on GitHub, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
+4. Wait ~1–2 minutes and visit `https://roger8849.github.io`.
 
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+> **Privacy Note:** This site intentionally excludes phone numbers, identification numbers, postal/street addresses, and work/institutional email addresses—publishing only the personal contact email (`roger8849@gmail.com`) and public professional/academic profiles.

@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roger Steven Ramírez Espejo — Strategic Cloud Architect, Engineering Leader &amp; Ph.D. Researcher</title>
+  <meta
+    name="description"
+    content="Professional and academic profile of Roger Steven Ramírez Espejo: Senior Strategic Cloud Engineer &amp; Acting Engineering Manager at Google Cloud Consulting, Dual M.Sc., and Ph.D. Researcher in Artificial Intelligence at Universidad Nacional de Colombia."
+  >
+  <meta name="author" content="Roger Steven Ramírez Espejo">
+  <link rel="canonical" href="https://roger8849.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Roger Steven Ramírez Espejo — Engineering Leader, Cloud Architect &amp; Ph.D. Researcher">
+  <meta
+    property="og:description"
+    content="16+ years directing enterprise cloud architecture, zero-trust networking, and distributed systems across Google Cloud, SAP, and Globant, alongside doctoral research in Agentic AI at UNAL."
+  >
+  <meta property="og:url" content="https://roger8849.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Roger Steven Ramírez Espejo — Professional &amp; Academic Profile">
+  <meta
+    name="twitter:description"
+    content="Senior Strategic Cloud Engineer &amp; Acting Engineering Manager at Google Cloud Consulting | Ph.D. Researcher in Artificial Intelligence (UNAL)."
+  >
+
+  <!-- Typography: Editorial Serif + Geometric-Humanist Sans + Precision Mono (Non-blocking) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    media="print"
+    onload="this.media='all'"
+  >
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    >
+  </noscript>
+
+  <link rel="stylesheet" href="styles/index.css">
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Structured Data (Strictly Privacy-Minimized: Personal Email & Public Profiles Only) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Roger Steven Ramírez Espejo",
+      "url": "https://roger8849.github.io/",
+      "email": "mailto:roger8849@gmail.com",
+      "jobTitle": "Senior Strategic Cloud Engineer & Acting Engineering Manager",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Google Cloud Consulting"
+      },
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "Universidad Nacional de Colombia — PLaS Research Group"
+      },
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "Pontificia Universidad Javeriana"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Universidad Nacional de Colombia"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Politécnico Grancolombiano"
+        }
+      ],
+      "knowsLanguage": ["es", "en", "pt-BR", "fr"],
+      "sameAs": [
+        "https://github.com/roger8849",
+        "https://www.linkedin.com/in/roger8849/",
+        "https://scholar.google.com/citations?user=UGBnq4wAAAAJ&hl=en"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" id="brand-home-link" aria-label="Roger Steven Ramírez Espejo — Home">
+        <span class="brand-monogram" aria-hidden="true">R</span>
+        <span class="brand-name">Roger Ramírez Espejo</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#overview" id="nav-overview">Overview</a>
+        <a class="nav-link" href="#experience" id="nav-experience">Experience</a>
+        <a class="nav-link" href="#academic" id="nav-academic">Academic</a>
+        <a class="nav-link" href="#systems" id="nav-systems">Systems</a>
+        <a class="nav-link" href="#publications" id="nav-publications">Publications</a>
+        <a class="nav-link" href="#contact" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="Toggle color theme"
+          title="Switch light / dark reading mode"
+        >
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation">
+    <a class="nav-link" href="#overview">Overview</a>
+    <a class="nav-link" href="#experience">Experience</a>
+    <a class="nav-link" href="#academic">Academic &amp; Ph.D. Research</a>
+    <a class="nav-link" href="#systems">Engineering Systems</a>
+    <a class="nav-link" href="#publications">Publications &amp; Credentials</a>
+    <a class="nav-link" href="#contact">Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-kicker">
+              Engineering Leadership · Strategic Cloud Architecture · Ph.D. Researcher in AI
+            </p>
+            <h1 class="hero-title">Roger Steven Ramírez Espejo</h1>
+            <p class="hero-lead">
+              Senior Strategic Cloud Engineer and Acting Engineering Manager at
+              <strong>Google Cloud Consulting</strong>, and <strong>Ph.D. Researcher in Artificial Intelligence</strong>
+              at Universidad Nacional de Colombia. Over 16 years bridging zero-trust enterprise cloud architecture,
+              distributed systems engineering, and applied agentic AI research.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="mailto:roger8849@gmail.com" id="hero-email-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                Email Roger
+              </a>
+
+              <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="roger8849@gmail.com">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copy Email</span>
+              </button>
+
+              <a class="btn btn-secondary" href="#academic" id="hero-academic-link">
+                Academic Research
+              </a>
+            </div>
+
+            <div class="hero-links" aria-label="Public professional and academic profiles">
+              <a class="profile-link" href="https://github.com/roger8849" target="_blank" rel="noopener noreferrer" id="hero-github-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+                </svg>
+                GitHub
+              </a>
+
+              <a class="profile-link" href="https://www.linkedin.com/in/roger8849/" target="_blank" rel="noopener noreferrer" id="hero-linkedin-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+                LinkedIn
+              </a>
+
+              <a class="profile-link" href="https://scholar.google.com/citations?user=UGBnq4wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" id="hero-scholar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                Google Scholar
+              </a>
+            </div>
+          </div>
+
+          <!-- Architectural Dossier Card -->
+          <aside class="dossier-card" aria-label="Executive and academic snapshot">
+            <div class="dossier-header">
+              <span class="dossier-title">Profile Dossier</span>
+              <span class="dossier-meta">Industry &amp; Academia</span>
+            </div>
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Current</dt>
+                <dd>
+                  Google Cloud Consulting (PSO)
+                  <span class="dossier-sub">Senior Strategic Cloud Engineer &amp; Acting Engineering Manager</span>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Research</dt>
+                <dd>
+                  Ph.D. in Engineering — AI
+                  <span class="dossier-sub">Universidad Nacional de Colombia · PLaS Group</span>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Degrees</dt>
+                <dd>
+                  Dual M.Sc. &amp; B.Eng.
+                  <span class="dossier-sub">Distributed Systems (Javeriana) · CS (UNAL)</span>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Certified</dt>
+                <dd>
+                  Google Cloud Professional
+                  <span class="dossier-sub">Cloud Architect · Network Engineer (Renewed 2025)</span>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Languages</dt>
+                <dd>
+                  Spanish · English · Portuguese (BR)
+                  <span class="dossier-sub">Full professional proficiency · French (Elementary)</span>
+                </dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Contact</dt>
+                <dd>
+                  <a href="mailto:roger8849@gmail.com">roger8849@gmail.com</a>
+                </dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <!-- Key Verified Figures -->
+        <div class="metrics-ribbon" aria-label="Career and academic highlights">
+          <div class="metric-item">
+            <span class="metric-value">16+</span>
+            <span class="metric-label">Years in enterprise software, cloud &amp; distributed systems</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">5</span>
+            <span class="metric-label">Concurrent Tier-1 cloud transformation programs directed</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">3</span>
+            <span class="metric-label">Published university dissertations + active Ph.D. research</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">3 + 1</span>
+            <span class="metric-label">Trilingual executive delivery (ES / EN / PT-BR) + starter French</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Executive Profile & Core Competencies -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / Overview</span>
+          <div>
+            <h2 class="section-heading">Production Cloud Authority Meets Scholarly Rigor</h2>
+            <p class="section-intro">
+              Directing complex enterprise infrastructure programs while researching how agentic AI systems shape human architectural judgment.
+            </p>
+          </div>
+        </div>
+
+        <div class="overview-narrative reveal">
+          <p>
+            Across roles at <strong>Google Cloud Consulting (PSO)</strong>, <strong>SAP</strong>, and <strong>Globant</strong>,
+            I have led mission-critical cloud transformations, zero-trust network architectures, high-stakes platform rescues,
+            and distributed engineering pods across Financial Services, Telecommunications, Retail, Public Healthcare, and Mining.
+            As an Acting Engineering Manager on Google's LATAM Infrastructure, Networking &amp; Security team, I balance hands-on
+            architectural authority with utilization planning, delivery margin governance, SOW scoping, and C-suite advisory.
+          </p>
+          <p>
+            In parallel, my academic work pairs <strong>dual M.Sc. degrees</strong> in Distributed Systems &amp; Networks and
+            Computer Science with active <strong>Ph.D. research in Artificial Intelligence</strong> at Universidad Nacional de Colombia.
+            My engineering portfolio translates research directly into reusable tooling—from stateful <strong>LangGraph + Vertex AI/Gemini</strong>
+            GCP architecture auditors and <strong>PMD Abstract Syntax Tree (AST)</strong> static analysis engines to deterministic
+            bibliometric pipelines and Terraform GitOps foundations.
+          </p>
+        </div>
+
+        <div class="competency-grid">
+          <article class="competency-panel reveal">
+            <p class="competency-kicker">Pillar I</p>
+            <h3 class="competency-title">Engineering &amp; Practice Leadership</h3>
+            <p class="competency-summary">
+              Acting Engineering Manager accountability across multi-disciplinary consulting pods, combining executive
+              CIO/CTO/CISO advisory with technical mentorship and delivery rigor.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Engineering Management</li>
+              <li class="tag">Capacity &amp; Margin Governance</li>
+              <li class="tag">RFP / SOW Scoping</li>
+              <li class="tag">Resident Cloud Architecture</li>
+              <li class="tag">C-Suite Advisory</li>
+              <li class="tag">GSI Partner Enablement</li>
+            </ul>
+          </article>
+
+          <article class="competency-panel reveal">
+            <p class="competency-kicker">Pillar II</p>
+            <h3 class="competency-title">Zero-Trust Cloud &amp; Hybrid Networking</h3>
+            <p class="competency-summary">
+              Regional technical authority for regulated cloud landing zones, defense-in-depth inspection fabrics,
+              hybrid interconnects, and multi-region disaster recovery blueprints.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Shared VPC &amp; Hub-and-Spoke</li>
+              <li class="tag">VPC Service Controls</li>
+              <li class="tag">Cloud NGFW &amp; NVAs</li>
+              <li class="tag">Interconnect &amp; HA VPN</li>
+              <li class="tag">Security Command Center</li>
+              <li class="tag">Multi-Region DR (HLD/LLD)</li>
+            </ul>
+          </article>
+
+          <article class="competency-panel reveal">
+            <p class="competency-kicker">Pillar III</p>
+            <h3 class="competency-title">Hybrid Platforms, Modernization &amp; IaC</h3>
+            <p class="competency-summary">
+              End-to-end execution of data-center exits, distributed Kubernetes and API management topologies,
+              and reproducible GitOps infrastructure automation.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">GKE &amp; Anthos</li>
+              <li class="tag">Google Distributed Cloud (GDC-SO)</li>
+              <li class="tag">Apigee Hybrid</li>
+              <li class="tag">GCVE &amp; HCX Migrations</li>
+              <li class="tag">Terraform &amp; Cloud Build GitOps</li>
+              <li class="tag">SAP Commerce Cloud</li>
+            </ul>
+          </article>
+
+          <article class="competency-panel reveal">
+            <p class="competency-kicker">Pillar IV</p>
+            <h3 class="competency-title">Applied Agentic AI &amp; Static Analysis</h3>
+            <p class="competency-summary">
+              Designing stateful multi-agent workflows, compiler-backed static code readiness suites, and
+              reproducible research engineering systems in Python and Java.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">LangGraph &amp; LangChain</li>
+              <li class="tag">Vertex AI / Gemini</li>
+              <li class="tag">PMD AST Static Analysis</li>
+              <li class="tag">Python (Pytest / Poetry)</li>
+              <li class="tag">Java &amp; Spring Boot</li>
+              <li class="tag">C/C++ (OpenMP)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Professional Experience -->
+    <section class="section section--tinted" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / Experience</span>
+          <div>
+            <h2 class="section-heading">Professional Trajectory</h2>
+            <p class="section-intro">
+              Progressive leadership from core backend &amp; financial systems engineering to Principal-level enterprise cloud architecture and consulting pod management.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <!-- Google -->
+          <article class="role-entry reveal">
+            <div class="role-meta">
+              <span class="role-period">Feb 2022 – Present</span>
+              <span class="role-org">Google</span>
+              <span class="role-location">Google Cloud Consulting (PSO) · Bogotá, Colombia</span>
+            </div>
+            <div>
+              <h3 class="role-title">Senior Strategic Cloud Engineer &amp; Acting Engineering Manager</h3>
+              <p class="role-subtitle">Infrastructure, Networking &amp; Security Practice — LATAM</p>
+              <ul class="role-bullets">
+                <li>
+                  <strong>Acting Engineering Management &amp; Practice Operations:</strong> Step into full people and practice
+                  accountability for the LATAM Infrastructure, Networking &amp; Security consulting pod during manager absences,
+                  steering consultant utilization, pod staffing, budget forecasting, developer mentorship, and SOW risk qualification.
+                </li>
+                <li>
+                  <strong>Multi-Program Executive Delivery:</strong> Simultaneously direct architecture and delivery across up to
+                  <strong>5 concurrent mission-critical enterprise transformations</strong> in Banking &amp; Financial Services,
+                  Telecommunications, Retail, National Healthcare, and Global Mining across Spanish, English, and Brazilian Portuguese.
+                </li>
+                <li>
+                  <strong>Regional Technical Authority:</strong> Primary LATAM technical referent for
+                  <strong>Google Distributed Cloud (GDC) Software-Only</strong>, <strong>Apigee Hybrid</strong>, and Zero-Trust
+                  hybrid networking—architecting Hub-and-Spoke Shared VPCs, VPC Service Controls, Cloud NGFW/NVA inspection
+                  fabrics, Security Command Center posture governance, and multi-region DR blueprints.
+                </li>
+                <li>
+                  <strong>Agentic AI Tooling &amp; Reusable PSO Blueprints:</strong> Coded an autonomous GCP Architectural
+                  Best-Practices Analyzer (<strong>LangGraph, LangChain, Vertex AI/Gemini, GCP Python SDKs</strong>) and authored
+                  standardized HLDs/LLDs, <strong>50+ enterprise production cutover test protocols</strong>, and reusable practice
+                  templates (GDC-SO TDD, Cloud Infrastructure Foundations Proposal, Resident Cloud Specialist Blueprint).
+                </li>
+                <li>
+                  <strong>Resident Cloud Architect &amp; Migrations:</strong> Embedded with premier LATAM banking and telco
+                  C-suites to lead multi-quarter architecture evolution reviews, GCVE/HCX data-center exits, and production
+                  Terraform + Cloud Build GitOps pipelines.
+                </li>
+              </ul>
+              <ul class="tag-list">
+                <li class="tag">Google Cloud</li>
+                <li class="tag">Acting EM</li>
+                <li class="tag">Zero-Trust Networking</li>
+                <li class="tag">GDC-SO &amp; Apigee Hybrid</li>
+                <li class="tag">Terraform GitOps</li>
+                <li class="tag">LangGraph &amp; Gemini</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- SAP -->
+          <article class="role-entry reveal">
+            <div class="role-meta">
+              <span class="role-period">Jan 2018 – Jan 2022</span>
+              <span class="role-org">SAP Colombia S.A.S.</span>
+              <span class="role-location">SAP Commerce Cloud · Bogotá, Colombia</span>
+            </div>
+            <div>
+              <h3 class="role-title">Senior Technical Leader &amp; Solution Architect</h3>
+              <p class="role-subtitle">Enterprise Cloud Migrations, Project Rescues &amp; Static Analysis</p>
+              <ul class="role-bullets">
+                <li>
+                  <strong>Multi-Industry Solution Architecture:</strong> Directed end-to-end architecture, custom Java/Spring
+                  engineering, and cloud transformation programs across <strong>8 industries</strong> (Retail, B2B Distribution,
+                  Consumer Goods, Manufacturing, Financial Services, Telecom, Pharmaceuticals, and Automotive).
+                </li>
+                <li>
+                  <strong>High-Stakes Technical Project Rescues:</strong> Led critical architectural turnarounds for complex
+                  enterprise e-commerce deployments via JVM/application performance profiling, Apache Solr search tuning,
+                  database bottleneck remediation, and release governance.
+                </li>
+                <li>
+                  <strong>Automated Cloud Migration Readiness:</strong> Steered on-premise-to-cloud and Oracle-to-<strong>Azure SQL</strong>
+                  transitions, engineering automated <strong>PMD Abstract Syntax Tree (AST)</strong> analyzers to detect
+                  deprecated extensions, SQL dialect coupling, and platform incompatibilities prior to cutover.
+                </li>
+                <li>
+                  <strong>Official SAP Documentation Authorship:</strong> Authored official SAP technical documentation while
+                  leading hybrid integrations at SAP, publishing <em>Setting up a VPN for SAP Commerce Cloud</em> as a reference
+                  guide for enterprise customers and consultants.
+                </li>
+              </ul>
+              <ul class="tag-list">
+                <li class="tag">SAP Commerce Cloud</li>
+                <li class="tag">Solution Architecture</li>
+                <li class="tag">PMD AST Analysis</li>
+                <li class="tag">Azure SQL Migrations</li>
+                <li class="tag">Apache Solr</li>
+                <li class="tag">Java / Spring</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Globant -->
+          <article class="role-entry reveal">
+            <div class="role-meta">
+              <span class="role-period">May 2014 – Dec 2017</span>
+              <span class="role-org">Globant</span>
+              <span class="role-location">Bogotá, Colombia</span>
+            </div>
+            <div>
+              <h3 class="role-title">Software Architect &amp; Technical Leader</h3>
+              <p class="role-subtitle">Distributed Agile Squads &amp; Digital Experience Platforms</p>
+              <ul class="role-bullets">
+                <li>
+                  <strong>Technical Squad Leadership:</strong> Directed distributed agile engineering teams building
+                  high-traffic digital experience and microservices platforms for North American financial and enterprise clients.
+                </li>
+                <li>
+                  <strong>Full-Stack &amp; Distributed Architecture:</strong> Defined API contracts, event-driven microservices
+                  patterns, and quality standards across <strong>Java, Spring Boot, JMS messaging, Adobe Experience Manager (AEM),
+                  Angular, and Apache Cassandra</strong>, earning the AEM Certified Developer credential.
+                </li>
+              </ul>
+              <ul class="tag-list">
+                <li class="tag">Software Architecture</li>
+                <li class="tag">Java &amp; Spring Boot</li>
+                <li class="tag">Adobe Experience Manager</li>
+                <li class="tag">Angular / TypeScript</li>
+                <li class="tag">Apache Cassandra</li>
+                <li class="tag">JMS Microservices</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Expandable Earlier Engineering Foundation (2009–2014) -->
+        <div class="earlier-career-toggle reveal">
+          <p class="earlier-career-summary">
+            <strong>Earlier Engineering Foundation (2009 – 2014):</strong> Senior Software Engineering, ATM/POS financial
+            switch interfaces, public-sector JEE systems, and Linux/Windows infrastructure administration.
+          </p>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            id="earlier-career-btn"
+            aria-expanded="false"
+            aria-controls="earlier-career-panel"
+          >
+            <span>Show Earlier Roles (4)</span>
+          </button>
+        </div>
+
+        <div class="earlier-career-panel" id="earlier-career-panel" hidden>
+          <article class="compact-role">
+            <div class="compact-role-top">
+              <h4>Senior Software Engineer</h4>
+              <span class="compact-role-date">Jan 2013 – Apr 2014</span>
+            </div>
+            <p class="compact-role-org">Prodigious LATAM</p>
+            <p>
+              Engineered modular enterprise web platforms and content delivery integrations using Java, Spring MVC,
+              and OpenText TeamSite for global automotive brands.
+            </p>
+          </article>
+
+          <article class="compact-role">
+            <div class="compact-role-top">
+              <h4>Postillion &amp; Java Financial Systems Engineer</h4>
+              <span class="compact-role-date">Mar 2012 – Dec 2012</span>
+            </div>
+            <p class="compact-role-org">Processa S.A.S.</p>
+            <p>
+              Built high-availability Java payment switch and transaction connectivity interfaces linking ATMs,
+              POS terminals, and financial institutions on the Postillion framework.
+            </p>
+          </article>
+
+          <article class="compact-role">
+            <div class="compact-role-top">
+              <h4>Senior JEE / Oracle Contractor Engineer</h4>
+              <span class="compact-role-date">May 2011 – Feb 2012</span>
+            </div>
+            <p class="compact-role-org">Bogotá Government Secretariat (Secretaría Distrital de Gobierno)</p>
+            <p>
+              Led requirements analysis and full-lifecycle enterprise systematization for the Permanent Unit of Justice (UPJ)
+              using JEE, JSF, Oracle ADF, Oracle 10g, and Oracle Application Server (OAS10g).
+            </p>
+          </article>
+
+          <article class="compact-role">
+            <div class="compact-role-top">
+              <h4>IT Infrastructure &amp; Systems Programmer</h4>
+              <span class="compact-role-date">Jan 2009 – Nov 2010</span>
+            </div>
+            <p class="compact-role-org">Comisión Nacional de Televisión (CNTV)</p>
+            <p>
+              Developed modules for the ORFEO government document management platform and administered Ubuntu Server,
+              Windows Server, and Microsoft Exchange messaging infrastructure.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Academic Profile & Doctoral Research -->
+    <section class="section" id="academic">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / Academic</span>
+          <div>
+            <h2 class="section-heading">Doctoral Research &amp; Academic Formation</h2>
+            <p class="section-intro">
+              Investigating human-AI reliance mechanisms in computing and software architecture, built upon two master's
+              degrees and a software engineering foundation.
+            </p>
+          </div>
+        </div>
+
+        <!-- Doctoral Research Spotlight -->
+        <article class="doctoral-spotlight reveal">
+          <div class="doctoral-top">
+            <div>
+              <h3 class="doctoral-title">Ph.D. in Engineering — Systems &amp; Computing (Artificial Intelligence)</h3>
+              <p class="doctoral-institution">
+                Universidad Nacional de Colombia (UNAL), Sede Bogotá · Programming Languages and Systems (<strong>PLaS</strong>) Research Group · 2025 – Present (Expected 2029)
+              </p>
+            </div>
+            <span class="doctoral-badge">Active Research · SLR Phase</span>
+          </div>
+
+          <div class="doctoral-grid">
+            <div>
+              <p class="doctoral-subheading">Research Agenda &amp; Current Phase</p>
+              <p>
+                My doctoral research investigates how Generative AI and Agentic Systems reshape cognitive effort,
+                metacognitive calibration, and architectural reasoning among computing learners and novice engineers.
+                Rather than assuming a pre-selected intervention, the active phase executes a rigorous, multi-database
+                <strong>Systematic Literature Review (SLR)</strong> mapping empirical constructs and measurement instruments
+                across introductory programming, software engineering, software architecture, and solution/systems architecture.
+              </p>
+              <p>
+                The resulting evidence map informs the design of <strong>cognitive scaffolding frameworks</strong> and
+                agentic pedagogical/developer tools that preserve independent systems thinking and architectural judgment.
+              </p>
+              <p class="slr-standards">
+                <strong>Methodological &amp; Curricular Anchors:</strong> PRISMA 2020 · PRISMA-S · Kitchenham &amp; Charters ·
+                ACM/IEEE-CS/AAAI CS2023 · IEEE SWEBOK V4 · Multi-database corpus synthesis (Scopus, Web of Science, ACM DL, IEEE Xplore, ERIC).
+              </p>
+            </div>
+
+            <div>
+              <p class="doctoral-subheading">Core Analytical Constructs</p>
+              <ul class="construct-list">
+                <li class="construct-item">
+                  <strong>Overreliance &amp; Automation Bias</strong>
+                  Uncritical acceptance of AI-generated code, specifications, or architectural recommendations despite defects or contextual mismatches.
+                </li>
+                <li class="construct-item">
+                  <strong>Cognitive &amp; Metacognitive Offloading</strong>
+                  Externalizing problem-solving and self-monitoring effort to AI—balancing immediate productivity affordances against learning trade-offs.
+                </li>
+                <li class="construct-item">
+                  <strong>Illusion of Competence (Calibration Gap)</strong>
+                  Divergence between perceived mastery during AI-assisted tasks and actual unassisted independent engineering performance.
+                </li>
+                <li class="construct-item">
+                  <strong>Deskilling &amp; Knowledge Debt</strong>
+                  Erosion or non-acquisition of foundational mental models required for requirements specification, software design, and solution architecture.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Complete Education & Dissertations Grid -->
+        <div class="education-grid">
+          <article class="degree-card reveal">
+            <div>
+              <p class="degree-period">2025 – Present · Expected Dec 2029</p>
+              <h3 class="degree-name">Ph.D. in Engineering — Systems &amp; Computing (AI)</h3>
+              <p class="degree-school">Universidad Nacional de Colombia (UNAL) · PLaS Research Group</p>
+              <p class="degree-thesis">
+                <em>Active Doctoral Investigation:</em> Curriculum-anchored systematic review and cognitive scaffolding
+                research on Generative AI reliance, metacognitive calibration, and architectural reasoning in computing education.
+              </p>
+            </div>
+            <div class="degree-links">
+              <a href="https://scholar.google.com/citations?user=UGBnq4wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+                Google Scholar Profile &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="degree-card reveal">
+            <div>
+              <p class="degree-period">2017 – Dec 2024</p>
+              <h3 class="degree-name">M.Sc. in Distributed Systems and Networks</h3>
+              <p class="degree-school">Pontificia Universidad Javeriana · Bogotá, Colombia</p>
+              <p class="degree-thesis">
+                <em>Master's Dissertation:</em> Automatic Analysis of Architectural Best Practices in Google Cloud
+                Implementations — stateful LangGraph &amp; Vertex AI/Gemini compliance auditing for enterprise GCP
+                topologies. Coursework in network design, distributed systems, cybersecurity, and software architecture.
+              </p>
+            </div>
+            <div class="degree-links">
+              <a href="https://repository.javeriana.edu.co/items/e89ecff9-5c97-4328-a065-1551cd560512" target="_blank" rel="noopener noreferrer">
+                Javeriana Institutional Repository &rarr;
+              </a>
+              <a href="https://github.com/roger8849/gcp_infra_best_practices_analyzer" target="_blank" rel="noopener noreferrer">
+                Source Code &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="degree-card reveal">
+            <div>
+              <p class="degree-period">Aug 2020 – Aug 2023</p>
+              <h3 class="degree-name">M.Sc. in Computer Science (Computing Science)</h3>
+              <p class="degree-school">Universidad Nacional de Colombia (UNAL) · Bogotá, Colombia</p>
+              <p class="degree-thesis">
+                <em>Master's Dissertation:</em> Automated Static Code Analysis for SAP Commerce Cloud Migration Projects —
+                6-module PMD Abstract Syntax Tree (AST) readiness suite benchmarked across enterprise storefronts.
+                Coursework in compilers &amp; ASTs, machine learning theory, neural networks, and cybersecurity.
+              </p>
+            </div>
+            <div class="degree-links">
+              <a href="https://bffrepositorio.unal.edu.co/server/api/core/bitstreams/106543f5-931a-4fcf-9897-53e4cc58b30b/content" target="_blank" rel="noopener noreferrer">
+                UNAL Repository (PDF) &rarr;
+              </a>
+              <a href="https://github.com/roger8849/sap_commerce_code_analyzer" target="_blank" rel="noopener noreferrer">
+                Source Code &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="degree-card reveal">
+            <div>
+              <p class="degree-period">Jan 2005 – Aug 2010</p>
+              <h3 class="degree-name">B.Eng. in Software Engineering</h3>
+              <p class="degree-school">Politécnico Grancolombiano · Bogotá, Colombia</p>
+              <p class="degree-thesis">
+                <em>Undergraduate Dissertation:</em> Cómputo y Simulación del Cabello Humano (Computation and Simulation
+                of Human Hair) — physics-based modeling of anisotropic hair dynamics via discretized Kirchhoff elastic
+                rods implemented in Java and Processing.
+              </p>
+            </div>
+            <div class="degree-links">
+              <a href="https://alejandria.poligran.edu.co/items/a5577d23-3d0a-47d3-b2b3-f5cc9c7b0f7e" target="_blank" rel="noopener noreferrer">
+                Alejandría Repository &rarr;
+              </a>
+              <a href="https://alejandria.poligran.edu.co/server/api/core/bitstreams/cf5a951c-eddd-43c4-8d64-630388331d2e/content" target="_blank" rel="noopener noreferrer">
+                Full Text PDF &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Selected Engineering, AI & Research Systems -->
+    <section class="section section--tinted" id="systems">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / Systems</span>
+          <div>
+            <h2 class="section-heading">Selected Engineering &amp; AI Systems</h2>
+            <p class="section-intro">
+              Open-source repositories and doctoral research pipelines demonstrating hands-on architecture across
+              agentic AI, static code analysis, cloud IaC, and systems algorithms.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter systems by domain">
+          <button type="button" class="filter-btn is-active" id="filter-all-btn" data-filter="all" aria-pressed="true">All Systems (5)</button>
+          <button type="button" class="filter-btn" id="filter-ai-btn" data-filter="ai" aria-pressed="false">Agentic AI &amp; Research</button>
+          <button type="button" class="filter-btn" id="filter-analysis-btn" data-filter="analysis" aria-pressed="false">Static Analysis</button>
+          <button type="button" class="filter-btn" id="filter-cloud-btn" data-filter="cloud" aria-pressed="false">Cloud &amp; IaC</button>
+          <button type="button" class="filter-btn" id="filter-core-btn" data-filter="core" aria-pressed="false">Algorithms &amp; Security</button>
+        </div>
+
+        <div class="systems-grid" id="systems-grid">
+          <!-- Featured System 1 -->
+          <article class="system-card system-card--featured reveal" data-category="ai cloud">
+            <div>
+              <div class="system-meta-row">
+                <span class="system-category">Agentic AI · Cloud Governance</span>
+                <span class="system-visibility">Public Repository</span>
+              </div>
+              <h3 class="system-title">Autonomous GCP Architectural Best-Practices Analyzer</h3>
+              <p class="system-desc">
+                Stateful multi-node <strong>LangGraph (StateGraph)</strong> and <strong>Vertex AI / Gemini</strong> agent
+                integrated with Google Cloud Resource Manager, Compute, IAM, and Secret Manager Python SDKs. Automatically
+                inventories live Organization hierarchies, VPCs, Subnets, Firewall policies, and VPN tunnels, cross-evaluates
+                topologies against Google Cloud best practices, and compiles Markdown/PDF executive audit reports.
+              </p>
+              <div class="system-footer">
+                <ul class="tag-list">
+                  <li class="tag">LangGraph</li>
+                  <li class="tag">LangChain</li>
+                  <li class="tag">Vertex AI / Gemini</li>
+                  <li class="tag">GCP Python SDKs</li>
+                </ul>
+                <div class="system-links">
+                  <a href="https://github.com/roger8849/gcp_infra_best_practices_analyzer" target="_blank" rel="noopener noreferrer">
+                    GitHub Repository &rarr;
+                  </a>
+                  <a href="https://repository.javeriana.edu.co/items/e89ecff9-5c97-4328-a065-1551cd560512" target="_blank" rel="noopener noreferrer">
+                    M.Sc. Thesis &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="system-arch-note" aria-label="Architecture workflow summary">
+              <span class="system-arch-label">Execution Pipeline</span>
+              1. GCP SDK Discovery (Org / VPC / Firewall / VPN)<br>
+              2. Structured StateGraph Topology Normalization<br>
+              3. Vertex AI / Gemini Best-Practice Evaluation<br>
+              4. Graphviz &amp; Markdown/PDF Compliance Dossier
+            </div>
+          </article>
+
+          <!-- System 2 -->
+          <article class="system-card reveal" data-category="analysis">
+            <div>
+              <div class="system-meta-row">
+                <span class="system-category">Compilers &amp; Static Analysis</span>
+                <span class="system-visibility">Public Repository</span>
+              </div>
+              <h3 class="system-title">SAP Commerce Multi-Module AST Static Code Analyzer</h3>
+              <p class="system-desc">
+                Six-module <strong>Java / Gradle &amp; Spring Boot</strong> static analysis suite built on
+                <strong>PMD Abstract Syntax Tree (AST)</strong> engines (Java, JavaScript, XML) and SemVer4j.
+                Benchmarked on enterprise B2C/B2B storefronts, surfacing <strong>7,400+ actionable migration findings</strong>
+                across SQL dialect coupling, deprecated extensions, 3rd-party dependencies, and custom code rules.
+              </p>
+            </div>
+            <div class="system-footer">
+              <ul class="tag-list">
+                <li class="tag">Java / Gradle</li>
+                <li class="tag">PMD AST</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">SemVer4j</li>
+              </ul>
+              <div class="system-links">
+                <a href="https://github.com/roger8849/sap_commerce_code_analyzer" target="_blank" rel="noopener noreferrer">
+                  GitHub Repository &rarr;
+                </a>
+                <a href="https://bffrepositorio.unal.edu.co/server/api/core/bitstreams/106543f5-931a-4fcf-9897-53e4cc58b30b/content" target="_blank" rel="noopener noreferrer">
+                  M.Sc. Thesis &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- System 3 -->
+          <article class="system-card reveal" data-category="ai">
+            <div>
+              <div class="system-meta-row">
+                <span class="system-category">Doctoral Research Engineering</span>
+                <span class="system-visibility">Private Research Repository</span>
+              </div>
+              <h3 class="system-title">Bibliometric &amp; PRISMA Deduplication Engine (bibdedup)</h3>
+              <p class="system-desc">
+                Deterministic, zero-dependency Python 3.8+ bibliometric ingestion and hierarchical deduplication
+                pipeline validated with <strong>pytest</strong>. Normalizes heterogeneous exports from
+                <strong>Scopus, Web of Science, ACM DL, IEEE Xplore (CSV), and ERIC (NBIB)</strong> using rule-based
+                DOI, title/author, and audit-logged matching to emit reproducible PRISMA tables and VOSviewer RIS corpora.
+              </p>
+            </div>
+            <div class="system-footer">
+              <ul class="tag-list">
+                <li class="tag">Python 3.8+</li>
+                <li class="tag">pytest</li>
+                <li class="tag">PRISMA 2020</li>
+                <li class="tag">VOSviewer RIS</li>
+              </ul>
+              <div class="system-links">
+                <a href="#academic">Research Context &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- System 4 -->
+          <article class="system-card reveal" data-category="cloud">
+            <div>
+              <div class="system-meta-row">
+                <span class="system-category">Infrastructure-as-Code · GitOps</span>
+                <span class="system-visibility">Public Repositories</span>
+              </div>
+              <h3 class="system-title">Enterprise Cloud Terraform, GitOps &amp; Hybrid Blueprints</h3>
+              <p class="system-desc">
+                Modular Terraform and Cloud Build GitOps repositories provisioning Google Cloud environments,
+                CI/CD infrastructure pipelines, OIDC-secured clustered Apache NiFi + ZooKeeper deployments,
+                and Anthos/GKE workload patterns for production cloud modernization.
+              </p>
+            </div>
+            <div class="system-footer">
+              <ul class="tag-list">
+                <li class="tag">Terraform</li>
+                <li class="tag">Cloud Build GitOps</li>
+                <li class="tag">Anthos / GKE</li>
+                <li class="tag">Apache NiFi</li>
+              </ul>
+              <div class="system-links">
+                <a href="https://github.com/roger8849/solutions-terraform-cloudbuild-gitops" target="_blank" rel="noopener noreferrer">
+                  Terraform GitOps &rarr;
+                </a>
+                <a href="https://github.com/roger8849/nifi-gcp-terraform" target="_blank" rel="noopener noreferrer">
+                  NiFi GCP &rarr;
+                </a>
+                <a href="https://github.com/roger8849/anthos-samples" target="_blank" rel="noopener noreferrer">
+                  Anthos &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- System 5 -->
+          <article class="system-card reveal" data-category="core">
+            <div>
+              <div class="system-meta-row">
+                <span class="system-category">Algorithms · Security</span>
+                <span class="system-visibility">Public Repositories</span>
+              </div>
+              <h3 class="system-title">Algorithms, Linear-Sieve Computation &amp; Security PoCs</h3>
+              <p class="system-desc">
+                Polyglot engineering archive spanning <strong>350+ Python &amp; Java algorithmic solutions</strong>
+                (Poetry, Pyright, Ruff), a high-throughput linear-sieve prime generator scaling up to Java's
+                <code>Long.MAX_VALUE</code>, and hands-on cybersecurity proofs of concept covering cryptographic
+                signatures, injection remediation, and network lab configurations.
+              </p>
+            </div>
+            <div class="system-footer">
+              <ul class="tag-list">
+                <li class="tag">Python &amp; Java</li>
+                <li class="tag">Algorithms</li>
+                <li class="tag">Cryptography PoCs</li>
+                <li class="tag">Linear Sieve</li>
+              </ul>
+              <div class="system-links">
+                <a href="https://github.com/roger8849/code-challenges-roger" target="_blank" rel="noopener noreferrer">
+                  350+ Challenges &rarr;
+                </a>
+                <a href="https://github.com/roger8849/PrimeNumberGenerator" target="_blank" rel="noopener noreferrer">
+                  Prime Sieve &rarr;
+                </a>
+                <a href="https://github.com/roger8849/cybersecurity" target="_blank" rel="noopener noreferrer">
+                  Security PoCs &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Publications, Certifications & Languages -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 / Publications &amp; Credentials</span>
+          <div>
+            <h2 class="section-heading">Dissertations, Technical Authorship &amp; Certifications</h2>
+            <p class="section-intro">
+              Institutional dissertations, official technical documentation, cloud architecture credentials, and multilingual capabilities.
+            </p>
+          </div>
+        </div>
+
+        <ol class="pub-list reveal" aria-label="Publications and dissertations">
+          <li class="pub-item">
+            <span class="pub-year">In Prep. · 2026</span>
+            <div class="pub-citation">
+              <strong>Ramírez Espejo, R. S.</strong>
+              <span class="pub-title">Generative AI Overreliance, Cognitive Offloading, and the Illusion of Competence Across Computing and Software Architecture: A Curriculum-Anchored Systematic Literature Review.</span>
+              <span class="pub-venue">Manuscript in preparation · PLaS Research Group, Universidad Nacional de Colombia.</span>
+            </div>
+            <div class="pub-actions">
+              <a class="btn btn-subtle" href="https://scholar.google.com/citations?user=UGBnq4wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+              </a>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <span class="pub-year">Dec 2024</span>
+            <div class="pub-citation">
+              <strong>Ramírez Espejo, R. S.</strong> (2024).
+              <span class="pub-title">Análisis automático de mejores prácticas de arquitectura en implementaciones de Google Cloud.</span>
+              <span class="pub-venue">Master's Dissertation (M.Sc. in Distributed Systems and Networks), Pontificia Universidad Javeriana.</span>
+            </div>
+            <div class="pub-actions">
+              <a class="btn btn-subtle" href="https://repository.javeriana.edu.co/items/e89ecff9-5c97-4328-a065-1551cd560512" target="_blank" rel="noopener noreferrer">
+                Repository
+              </a>
+              <button type="button" class="btn btn-subtle copy-bibtex-btn" id="bibtex-javeriana-btn" data-bibtex="javeriana2024">
+                Copy BibTeX
+              </button>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <span class="pub-year">Aug 2023</span>
+            <div class="pub-citation">
+              <strong>Ramírez Espejo, R. S.</strong> (2023).
+              <span class="pub-title">Análisis estático automático de código fuente para proyectos de migración a SAP Commerce Cloud.</span>
+              <span class="pub-venue">Master's Dissertation (M.Sc. in Computer Science), Universidad Nacional de Colombia.</span>
+            </div>
+            <div class="pub-actions">
+              <a class="btn btn-subtle" href="https://bffrepositorio.unal.edu.co/server/api/core/bitstreams/106543f5-931a-4fcf-9897-53e4cc58b30b/content" target="_blank" rel="noopener noreferrer">
+                PDF
+              </a>
+              <button type="button" class="btn btn-subtle copy-bibtex-btn" id="bibtex-unal-btn" data-bibtex="unal2023">
+                Copy BibTeX
+              </button>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <span class="pub-year">2018 – 2022</span>
+            <div class="pub-citation">
+              <strong>Ramírez Espejo, R. S.</strong>
+              <span class="pub-title">Setting up a VPN for SAP Commerce Cloud.</span>
+              <span class="pub-venue">Official SAP Technical Documentation · Authored as Senior Technical Leader at SAP Colombia.</span>
+            </div>
+            <div class="pub-actions">
+              <span class="tag">SAP Reference Guide</span>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <span class="pub-year">Aug 2010</span>
+            <div class="pub-citation">
+              <strong>Ramírez Espejo, R. S.</strong> (2010).
+              <span class="pub-title">Cómputo y Simulación del Cabello Humano.</span>
+              <span class="pub-venue">Undergraduate Dissertation (B.Eng. in Software Engineering), Politécnico Grancolombiano.</span>
+            </div>
+            <div class="pub-actions">
+              <a class="btn btn-subtle" href="https://alejandria.poligran.edu.co/items/a5577d23-3d0a-47d3-b2b3-f5cc9c7b0f7e" target="_blank" rel="noopener noreferrer">
+                Repository
+              </a>
+              <a class="btn btn-subtle" href="https://alejandria.poligran.edu.co/server/api/core/bitstreams/cf5a951c-eddd-43c4-8d64-630388331d2e/content" target="_blank" rel="noopener noreferrer">
+                PDF
+              </a>
+              <button type="button" class="btn btn-subtle copy-bibtex-btn" id="bibtex-poligran-btn" data-bibtex="poligran2010">
+                Copy BibTeX
+              </button>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Certifications & Languages -->
+        <div class="credentials-grid">
+          <div class="credentials-box reveal">
+            <h3>Professional Certifications</h3>
+            <ul class="cert-list">
+              <li class="cert-item">
+                <div>
+                  <span class="cert-name">Professional Cloud Network Engineer</span>
+                  <span class="cert-issuer">Google Cloud Certified</span>
+                </div>
+                <span class="cert-date">Sep 2023 · Renewed Dec 2025</span>
+              </li>
+              <li class="cert-item">
+                <div>
+                  <span class="cert-name">Professional Cloud Architect</span>
+                  <span class="cert-issuer">Google Cloud Certified</span>
+                </div>
+                <span class="cert-date">Sep 2023</span>
+              </li>
+              <li class="cert-item">
+                <div>
+                  <span class="cert-name">Associate Cloud Engineer</span>
+                  <span class="cert-issuer">Google Cloud Certified</span>
+                </div>
+                <span class="cert-date">Aug 2022</span>
+              </li>
+              <li class="cert-item">
+                <div>
+                  <span class="cert-name">Cloud Digital Leader</span>
+                  <span class="cert-issuer">Google Cloud Certified</span>
+                </div>
+                <span class="cert-date">Apr 2022</span>
+              </li>
+              <li class="cert-item">
+                <div>
+                  <span class="cert-name">Adobe Experience Manager (AEM) Certified Developer</span>
+                  <span class="cert-issuer">Adobe</span>
+                </div>
+                <span class="cert-date">Certified</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="credentials-box reveal">
+            <h3>Languages</h3>
+            <ul class="lang-list">
+              <li class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">Spanish</span>
+                  <span class="lang-level">Native</span>
+                </div>
+                <div class="lang-meter" role="progressbar" aria-label="Spanish proficiency: Native" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                  <div class="lang-meter-fill" style="width: 100%"></div>
+                </div>
+              </li>
+              <li class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Full Professional</span>
+                </div>
+                <div class="lang-meter" role="progressbar" aria-label="English proficiency: Full Professional" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                  <div class="lang-meter-fill" style="width: 95%"></div>
+                </div>
+              </li>
+              <li class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">Portuguese (Brazil)</span>
+                  <span class="lang-level">Full Professional</span>
+                </div>
+                <div class="lang-meter" role="progressbar" aria-label="Portuguese Brazil proficiency: Full Professional" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                  <div class="lang-meter-fill" style="width: 92%"></div>
+                </div>
+              </li>
+              <li class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">French</span>
+                  <span class="lang-level">Elementary / Starter</span>
+                </div>
+                <div class="lang-meter" role="progressbar" aria-label="French proficiency: Elementary" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">
+                  <div class="lang-meter-fill" style="width: 30%"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: Contact (Strictly Personal Email & Public Profiles Only) -->
+    <section class="section section--tinted" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div>
+            <span class="section-index">06 / Contact</span>
+            <h2>Get in Touch</h2>
+            <p>
+              For academic research collaboration, doctoral discussions on human-AI reliance and computing education,
+              executive technical advisory, or speaking invitations, reach out directly by personal email or connect
+              via my public profiles.
+            </p>
+          </div>
+
+          <div class="contact-channels">
+            <div class="contact-email-box">
+              <div>
+                <span class="contact-email-label">Personal Email</span>
+                <a class="contact-email-link" href="mailto:roger8849@gmail.com" id="contact-email-link">
+                  roger8849@gmail.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="btn btn-subtle"
+                id="contact-copy-email-btn"
+                data-email="roger8849@gmail.com"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-social-row">
+              <a class="social-tile" href="https://github.com/roger8849" target="_blank" rel="noopener noreferrer" id="contact-github-link">
+                GitHub
+              </a>
+              <a class="social-tile" href="https://www.linkedin.com/in/roger8849/" target="_blank" rel="noopener noreferrer" id="contact-linkedin-link">
+                LinkedIn
+              </a>
+              <a class="social-tile" href="https://scholar.google.com/citations?user=UGBnq4wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" id="contact-scholar-link">
+                Scholar
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="footer-year">2026</span> Roger Steven Ramírez Espejo. Views and research expressed are my own.</span>
+      <span>Hosted on GitHub Pages · <a href="#top">Back to top &uarr;</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
