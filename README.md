@@ -4,9 +4,9 @@ Static multilingual personal website showcasing the professional engineering lea
 
 ## Languages & URL Structure
 
-- **English (Default / `x-default`):** `/` ([`index.html`](index.html))
-- **Español:** `/es/` ([`es/index.html`](es/index.html))
-- **Português (Brasil):** `/pt/` ([`pt/index.html`](pt/index.html))
+- **English (Default / `x-default`):** `/` ([`index.html`](index.html)) · Ph.D. Progress Report: `/phd-progress/` ([`phd-progress/index.html`](phd-progress/index.html))
+- **Español:** `/es/` ([`es/index.html`](es/index.html)) · Reporte Doctoral: `/es/phd-progress/` ([`es/phd-progress/index.html`](es/phd-progress/index.html))
+- **Português (Brasil):** `/pt/` ([`pt/index.html`](pt/index.html)) · Relatório de Doutorado: `/pt/phd-progress/` ([`pt/phd-progress/index.html`](pt/phd-progress/index.html))
 
 Each language page is a dedicated static HTML5 document with localized `<html lang>`, `<title>`, `<meta name="description">`, Open Graph `og:locale`, JSON-LD `Person` metadata, and bidirectional `hreflang` links so search engines index and surface your profile in English, Spanish, and Portuguese.
 

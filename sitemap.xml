@@ -49,4 +49,34 @@
       <image:title>Roger Ramírez Espejo — Arquiteto Cloud Estratégico e Pesquisador de Doutorado</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://roger8849.github.io/phd-progress/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roger8849.github.io/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roger8849.github.io/es/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://roger8849.github.io/pt/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roger8849.github.io/phd-progress/" />
+  </url>
+  <url>
+    <loc>https://roger8849.github.io/es/phd-progress/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roger8849.github.io/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roger8849.github.io/es/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://roger8849.github.io/pt/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roger8849.github.io/phd-progress/" />
+  </url>
+  <url>
+    <loc>https://roger8849.github.io/pt/phd-progress/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roger8849.github.io/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roger8849.github.io/es/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://roger8849.github.io/pt/phd-progress/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roger8849.github.io/phd-progress/" />
+  </url>
 </urlset>

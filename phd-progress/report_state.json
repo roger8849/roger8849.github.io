@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0-public",
+  "primary_language": "en",
+  "languages": [
+    "en",
+    "es",
+    "pt-BR"
+  ],
+  "report_urls": {
+    "en": "https://roger8849.github.io/phd-progress/",
+    "es": "https://roger8849.github.io/es/phd-progress/",
+    "pt": "https://roger8849.github.io/pt/phd-progress/"
+  },
+  "last_meeting_date": "2026-12-03",
+  "report_cutoff_date": "2026-12-16",
+  "report_updated_utc": "2026-12-16T19:25:00Z",
+  "report_mode": "cumulative_no_new_meeting",
+  "metrics_snapshot": {
+    "asana_v3_done": 21,
+    "asana_v3_total": 30,
+    "asana_global_done": 56,
+    "asana_global_active_total": 65,
+    "asana_completed_since_last_meeting": 21,
+    "asana_completed_past_7d": 18,
+    "v3_records_identified": 7938,
+    "v3_duplicates_removed": 4243,
+    "v3_unique_records": 3695,
+    "vosviewer_maps_v3": 9,
+    "pilot_kappa_binary": 0.634,
+    "screening_auto_decided": 2660,
+    "screening_human_queue": 1035,
+    "triage_p0": 117,
+    "triage_p1": 152,
+    "triage_p2": 766,
+    "latest_commit_sha": "af19574"
+  },
+  "archived_reports": []
+}
