@@ -1,5 +1,5 @@
 /**
- * Roger Steven Ramírez Espejo — Personal GitHub Pages Site
+ * Roger Ramírez Espejo — Personal GitHub Pages Site
  * Lightweight progressive enhancement: localized UI strings (EN / ES / PT-BR),
  * hash-preserving language switching, theme persistence, scroll progress,
  * active section indicator, project domain filtering, copy-to-clipboard helpers,
@@ -283,7 +283,7 @@
      ------------------------------------------------------------------------ */
   const bibtexEntries = {
     javeriana2024: `@mastersthesis{ramirezespejo2024gcp,
-  author  = {Ram{\\'i}rez Espejo, Roger Steven},
+  author  = {Ram{\\'i}rez Espejo, Roger},
   title   = {An{\\'a}lisis autom{\\'a}tico de mejores pr{\\'a}cticas de arquitectura en implementaciones de Google Cloud},
   school  = {Pontificia Universidad Javeriana},
   year    = {2024},
@@ -291,7 +291,7 @@
   url     = {https://repository.javeriana.edu.co/items/e89ecff9-5c97-4328-a065-1551cd560512}
 }`,
     unal2023: `@mastersthesis{ramirezespejo2023sap,
-  author  = {Ram{\\'i}rez Espejo, Roger Steven},
+  author  = {Ram{\\'i}rez Espejo, Roger},
   title   = {An{\\'a}lisis est{\\'a}tico autom{\\'a}tico de c{\\'o}digo fuente para proyectos de migraci{\\'o}n a SAP Commerce Cloud},
   school  = {Universidad Nacional de Colombia},
   year    = {2023},
@@ -299,7 +299,7 @@
   url     = {https://bffrepositorio.unal.edu.co/server/api/core/bitstreams/106543f5-931a-4fcf-9897-53e4cc58b30b/content}
 }`,
     poligran2010: `@thesis{ramirezespejo2010hair,
-  author  = {Ram{\\'i}rez Espejo, Roger Steven},
+  author  = {Ram{\\'i}rez Espejo, Roger},
   title   = {C{\\'o}mputo y Simulaci{\\'o}n del Cabello Humano},
   type    = {Undergraduate Dissertation (B.Eng. in Software Engineering)},
   school  = {Polit{\\'e}cnico Grancolombiano},

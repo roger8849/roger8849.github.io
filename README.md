@@ -1,6 +1,6 @@
-# Roger Steven Ramírez Espejo — Multilingual GitHub Pages Profile
+# Roger Ramírez Espejo — Multilingual GitHub Pages Profile
 
-Static multilingual personal website showcasing the professional engineering leadership, cloud architecture, and academic research profile of **Roger Steven Ramírez Espejo**, hosted at [https://roger8849.github.io](https://roger8849.github.io).
+Static multilingual personal website showcasing the professional engineering leadership, cloud architecture, and academic research profile of **Roger Ramírez Espejo**, hosted at [https://roger8849.github.io](https://roger8849.github.io).
 
 ## Languages & URL Structure
 
@@ -15,7 +15,7 @@ Each language page is a dedicated static HTML5 document with localized `<html la
 - `index.html`, `es/index.html`, `pt/index.html` — Localized semantic HTML5 profile pages
 - `styles/index.css` — Shared responsive Vanilla CSS design system (light/dark themes, language switcher, print stylesheet)
 - `scripts/main.js` — Shared interactive JS (localized notifications/labels, hash-preserving language switch, theme toggle, domain filter, email & BibTeX clipboard copy)
-- `assets/favicon.svg` — Minimal typographic monogram icon
+- `assets/favicon.svg` & `assets/roger-ramirez-espejo.{webp,jpg}` — Minimal typographic monogram icon and EXIF-stripped portrait photo
 - `.nojekyll` — Disables Jekyll preprocessing on GitHub Pages for direct static hosting
 - `robots.txt` & `sitemap.xml` — Search engine crawling and multilingual `hreflang` sitemap
 
