@@ -1,15 +1,23 @@
-# Roger Steven Ramírez Espejo — GitHub Pages Profile
+# Roger Steven Ramírez Espejo — Multilingual GitHub Pages Profile
 
-Static personal website showcasing the professional engineering leadership, cloud architecture, and academic research profile of **Roger Steven Ramírez Espejo**, hosted at [https://roger8849.github.io](https://roger8849.github.io).
+Static multilingual personal website showcasing the professional engineering leadership, cloud architecture, and academic research profile of **Roger Steven Ramírez Espejo**, hosted at [https://roger8849.github.io](https://roger8849.github.io).
 
-## Structure
+## Languages & URL Structure
 
-- `index.html` — Semantic HTML5 profile (Executive Overview, Experience, Doctoral Research & Education, Engineering Systems, Publications & Credentials, Contact)
-- `styles/index.css` — Responsive Vanilla CSS design system with light/dark reading modes and print stylesheet
-- `scripts/main.js` — Progressive-enhancement UI interactions (theme toggle, scroll progress, systems domain filter, BibTeX & email clipboard copy)
+- **English (Default / `x-default`):** `/` ([`index.html`](index.html))
+- **Español:** `/es/` ([`es/index.html`](es/index.html))
+- **Português (Brasil):** `/pt/` ([`pt/index.html`](pt/index.html))
+
+Each language page is a dedicated static HTML5 document with localized `<html lang>`, `<title>`, `<meta name="description">`, Open Graph `og:locale`, JSON-LD `Person` metadata, and bidirectional `hreflang` links so search engines index and surface your profile in English, Spanish, and Portuguese.
+
+## Repository Structure
+
+- `index.html`, `es/index.html`, `pt/index.html` — Localized semantic HTML5 profile pages
+- `styles/index.css` — Shared responsive Vanilla CSS design system (light/dark themes, language switcher, print stylesheet)
+- `scripts/main.js` — Shared interactive JS (localized notifications/labels, hash-preserving language switch, theme toggle, domain filter, email & BibTeX clipboard copy)
 - `assets/favicon.svg` — Minimal typographic monogram icon
 - `.nojekyll` — Disables Jekyll preprocessing on GitHub Pages for direct static hosting
-- `robots.txt` & `sitemap.xml` — Search engine indexing metadata
+- `robots.txt` & `sitemap.xml` — Search engine crawling and multilingual `hreflang` sitemap
 
 ## Local Preview
 
@@ -17,7 +25,10 @@ Static personal website showcasing the professional engineering leadership, clou
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in your browser.
+Then open:
+- English: `http://localhost:8000/`
+- Español: `http://localhost:8000/es/`
+- Português: `http://localhost:8000/pt/`
 
 ## Deployment (GitHub Pages)
 
@@ -25,5 +36,7 @@ Then open `http://localhost:8000` in your browser.
 2. In the repository on GitHub, open **Settings → Pages**.
 3. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
 4. Wait ~1–2 minutes and visit `https://roger8849.github.io`.
+
+> **Custom Domain Note:** All internal links, assets, and language switcher URLs use relative paths, so the site works out of the box on any future custom domain. When you add a custom domain later, optionally find-and-replace `https://roger8849.github.io` in `index.html`, `es/index.html`, `pt/index.html`, `sitemap.xml`, and `robots.txt` so canonical and `hreflang` tags point to your new domain.
 
 > **Privacy Note:** This site intentionally excludes phone numbers, identification numbers, postal/street addresses, and work/institutional email addresses—publishing only the personal contact email (`roger8849@gmail.com`) and public professional/academic profiles.

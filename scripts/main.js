@@ -1,6 +1,7 @@
 /**
  * Roger Steven Ramírez Espejo — Personal GitHub Pages Site
- * Lightweight progressive enhancement: theme persistence, scroll progress,
+ * Lightweight progressive enhancement: localized UI strings (EN / ES / PT-BR),
+ * hash-preserving language switching, theme persistence, scroll progress,
  * active section indicator, project domain filtering, copy-to-clipboard helpers,
  * and expandable earlier-career timeline.
  */
@@ -8,6 +9,44 @@
   'use strict';
 
   const root = document.documentElement;
+  const rawLang = (root.getAttribute('lang') || 'en').toLowerCase();
+  const pageLang = rawLang.startsWith('es')
+    ? 'es'
+    : rawLang.startsWith('pt')
+      ? 'pt'
+      : 'en';
+
+  const i18n = {
+    en: {
+      copiedEmail: (email) => `Copied ${email} to clipboard`,
+      copiedBibtex: 'BibTeX citation copied to clipboard',
+      copyError: 'Unable to copy automatically — please select and copy manually.',
+      switchToLight: 'Switch to light theme',
+      switchToDark: 'Switch to dark theme',
+      showEarlier: 'Show Earlier Roles (4)',
+      hideEarlier: 'Hide Earlier Roles'
+    },
+    es: {
+      copiedEmail: (email) => `${email} copiado al portapapeles`,
+      copiedBibtex: 'Cita BibTeX copiada al portapapeles',
+      copyError: 'No se pudo copiar automáticamente; selecciona y copia manualmente.',
+      switchToLight: 'Cambiar a tema claro',
+      switchToDark: 'Cambiar a tema oscuro',
+      showEarlier: 'Ver roles anteriores (4)',
+      hideEarlier: 'Ocultar roles anteriores'
+    },
+    pt: {
+      copiedEmail: (email) => `${email} copiado para a área de transferência`,
+      copiedBibtex: 'Citação BibTeX copiada para a área de transferência',
+      copyError: 'Não foi possível copiar automaticamente — selecione e copie manualmente.',
+      switchToLight: 'Alternar para tema claro',
+      switchToDark: 'Alternar para tema escuro',
+      showEarlier: 'Ver experiências anteriores (4)',
+      hideEarlier: 'Ocultar experiências anteriores'
+    }
+  };
+
+  const t = i18n[pageLang] || i18n.en;
   const toastEl = document.getElementById('toast');
   let toastTimer = null;
 
@@ -38,7 +77,7 @@
       }
       showToast(successMessage);
     } catch (_err) {
-      showToast('Unable to copy automatically — please select and copy manually.');
+      showToast(t.copyError);
     }
   }
 
@@ -65,7 +104,7 @@
     if (themeToggleBtn) {
       themeToggleBtn.setAttribute(
         'aria-label',
-        theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'
+        theme === 'dark' ? t.switchToLight : t.switchToDark
       );
     }
   }
@@ -78,7 +117,32 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Mobile Navigation Drawer
+     2. Language Switcher — Preserve Active Section Hash & Save Preference
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll('.lang-link').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const targetLang = link.getAttribute('data-lang');
+      if (targetLang) {
+        try {
+          localStorage.setItem('preferredLang', targetLang);
+        } catch (_err) {
+          /* Ignore storage errors */
+        }
+      }
+      if (link.getAttribute('aria-current') === 'page') {
+        event.preventDefault();
+        return;
+      }
+      const currentHash = window.location.hash;
+      const baseHref = link.getAttribute('href');
+      if (currentHash && baseHref && !baseHref.includes('#')) {
+        link.setAttribute('href', `${baseHref}${currentHash}`);
+      }
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     3. Mobile Navigation Drawer
      ------------------------------------------------------------------------ */
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileNavDrawer = document.getElementById('mobile-nav-drawer');
@@ -105,7 +169,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Reading Scroll Progress & Active Section Scrollspy
+     4. Reading Scroll Progress & Active Section Scrollspy
      ------------------------------------------------------------------------ */
   const progressBar = document.getElementById('scroll-progress');
   const navLinks = Array.from(document.querySelectorAll('.site-nav .nav-link'));
@@ -142,7 +206,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Graceful Scroll Reveal (Progressive Enhancement)
+     5. Graceful Scroll Reveal (Progressive Enhancement)
      ------------------------------------------------------------------------ */
   const revealItems = Array.from(document.querySelectorAll('.reveal'));
   const prefersReducedMotion =
@@ -165,7 +229,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Earlier Career Expand / Collapse Toggle
+     6. Earlier Career Expand / Collapse Toggle
      ------------------------------------------------------------------------ */
   const earlierBtn = document.getElementById('earlier-career-btn');
   const earlierPanel = document.getElementById('earlier-career-panel');
@@ -181,13 +245,13 @@
       earlierBtn.setAttribute('aria-expanded', String(willOpen));
       const label = earlierBtn.querySelector('span');
       if (label) {
-        label.textContent = willOpen ? 'Hide Earlier Roles' : 'Show Earlier Roles (4)';
+        label.textContent = willOpen ? t.hideEarlier : t.showEarlier;
       }
     });
   }
 
   /* ------------------------------------------------------------------------
-     6. Engineering Systems Domain Filter
+     7. Engineering Systems Domain Filter
      ------------------------------------------------------------------------ */
   const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
   const systemCards = Array.from(document.querySelectorAll('.system-card'));
@@ -215,7 +279,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     7. Copy Personal Email & Academic BibTeX Citations
+     8. Copy Personal Email & Academic BibTeX Citations
      ------------------------------------------------------------------------ */
   const bibtexEntries = {
     javeriana2024: `@mastersthesis{ramirezespejo2024gcp,
@@ -249,7 +313,7 @@
     btn.addEventListener('click', () => {
       const email = btn.getAttribute('data-email');
       if (email) {
-        copyText(email, `Copied ${email} to clipboard`);
+        copyText(email, t.copiedEmail(email));
       }
     });
   });
@@ -258,13 +322,13 @@
     btn.addEventListener('click', () => {
       const key = btn.getAttribute('data-bibtex');
       if (key && bibtexEntries[key]) {
-        copyText(bibtexEntries[key], 'BibTeX citation copied to clipboard');
+        copyText(bibtexEntries[key], t.copiedBibtex);
       }
     });
   });
 
   /* ------------------------------------------------------------------------
-     8. Footer Year Sync
+     9. Footer Year Sync
      ------------------------------------------------------------------------ */
   const yearEl = document.getElementById('footer-year');
   if (yearEl) {

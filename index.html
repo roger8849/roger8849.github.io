@@ -10,10 +10,18 @@
   >
   <meta name="author" content="Roger Steven Ramírez Espejo">
   <link rel="canonical" href="https://roger8849.github.io/">
+  <link rel="alternate" hreflang="en" href="https://roger8849.github.io/">
+  <link rel="alternate" hreflang="es" href="https://roger8849.github.io/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://roger8849.github.io/pt/">
+  <link rel="alternate" hreflang="pt" href="https://roger8849.github.io/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://roger8849.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_CO">
+  <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:title" content="Roger Steven Ramírez Espejo — Engineering Leader, Cloud Architect &amp; Ph.D. Researcher">
   <meta
     property="og:description"
@@ -121,6 +129,12 @@
       </nav>
 
       <div class="header-actions">
+        <div class="lang-switcher" role="navigation" aria-label="Language selector">
+          <a class="lang-link is-current" href="./" hreflang="en" data-lang="en" aria-current="page" id="lang-en-link" title="English">EN</a>
+          <a class="lang-link" href="es/" hreflang="es" data-lang="es" id="lang-es-link" title="Español">ES</a>
+          <a class="lang-link" href="pt/" hreflang="pt-BR" data-lang="pt" id="lang-pt-link" title="Português (Brasil)">PT</a>
+        </div>
+
         <button
           type="button"
           class="icon-btn"
@@ -163,6 +177,14 @@
     <a class="nav-link" href="#systems">Engineering Systems</a>
     <a class="nav-link" href="#publications">Publications &amp; Credentials</a>
     <a class="nav-link" href="#contact">Contact</a>
+    <div class="mobile-lang-row">
+      <span class="mobile-lang-label">Language</span>
+      <div class="lang-switcher" role="navigation" aria-label="Mobile language selector">
+        <a class="lang-link is-current" href="./" hreflang="en" data-lang="en" aria-current="page" id="mobile-lang-en-link">EN</a>
+        <a class="lang-link" href="es/" hreflang="es" data-lang="es" id="mobile-lang-es-link">ES</a>
+        <a class="lang-link" href="pt/" hreflang="pt-BR" data-lang="pt" id="mobile-lang-pt-link">PT</a>
+      </div>
+    </div>
   </nav>
 
   <main id="main-content">
@@ -1202,7 +1224,12 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; <span id="footer-year">2026</span> Roger Steven Ramírez Espejo. Views and research expressed are my own.</span>
-      <span>Hosted on GitHub Pages · <a href="#top">Back to top &uarr;</a></span>
+      <span>
+        <a href="./" hreflang="en" aria-current="page">English</a> ·
+        <a href="es/" hreflang="es">Español</a> ·
+        <a href="pt/" hreflang="pt-BR">Português</a> ·
+        <a href="#top">Back to top &uarr;</a>
+      </span>
     </div>
   </footer>
 
