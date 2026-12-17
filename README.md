@@ -38,4 +38,4 @@ Then open:
 2. In Cloudflare DNS for `rapejo.com`, import the BIND zone file pointing apex (`@`) to GitHub Pages IPv4/IPv6 addresses and `www` (`CNAME`) to `roger8849.github.io.` (keep **DNS only / Gray cloud** while GitHub issues your TLS certificate).
 3. In the repository on GitHub, open **Settings → Pages**, verify **Custom domain** is set to `rapejo.com` (from `CNAME`), and check **Enforce HTTPS**.
 
-> **Privacy Note:** This site intentionally excludes phone numbers, identification numbers, postal/street addresses, and work/institutional email addresses—publishing only the personal contact email (`roger8849@gmail.com`) and public professional/academic profiles.
+> **Privacy Note:** This site intentionally excludes phone numbers, identification numbers, postal/street addresses, and private/institutional email addresses—publishing only the dedicated contact alias (`contact@rapejo.com`) and public professional/academic profiles.
