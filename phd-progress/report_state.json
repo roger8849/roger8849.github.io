@@ -7,13 +7,13 @@
     "pt-BR"
   ],
   "report_urls": {
-    "en": "https://roger8849.github.io/phd-progress/",
-    "es": "https://roger8849.github.io/es/phd-progress/",
-    "pt": "https://roger8849.github.io/pt/phd-progress/"
+    "en": "https://rapejo.com/phd-progress/",
+    "es": "https://rapejo.com/es/phd-progress/",
+    "pt": "https://rapejo.com/pt/phd-progress/"
   },
   "last_meeting_date": "2026-12-03",
   "report_cutoff_date": "2026-12-16",
-  "report_updated_utc": "2026-12-16T19:25:00Z",
+  "report_updated_utc": "2026-12-16T22:03:00Z",
   "report_mode": "cumulative_no_new_meeting",
   "metrics_snapshot": {
     "asana_v3_done": 21,
@@ -32,7 +32,7 @@
     "triage_p0": 117,
     "triage_p1": 152,
     "triage_p2": 766,
-    "latest_commit_sha": "af19574"
+    "latest_commit_sha": "7ce1caa"
   },
   "archived_reports": []
 }

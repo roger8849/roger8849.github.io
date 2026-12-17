@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://roger8849.github.io/sitemap.xml
+Sitemap: https://rapejo.com/sitemap.xml
