@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ph.D. Research Progress Report · Systematic Literature Review (SLR v3) — Roger Ramírez Espejo</title>
+  <meta name="description" content="Summarized, privacy-preserving doctoral progress report on Generative AI reliance, cognitive offloading, and illusion of competence in computing education and software architecture (Universidad Nacional de Colombia · PLaS)." />
+  <meta name="author" content="Roger Ramírez Espejo" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://rapejo.com/phd-progress/archive/report-2026-12-16.html" />
+  <link rel="alternate" hreflang="en" href="https://rapejo.com/phd-progress/" />
+  <link rel="alternate" hreflang="es" href="https://rapejo.com/es/phd-progress/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://rapejo.com/pt/phd-progress/" />
+  <link rel="alternate" hreflang="x-default" href="https://rapejo.com/phd-progress/" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Ph.D. Research Progress Report · Systematic Literature Review (SLR v3) — Roger Ramírez Espejo" />
+  <meta property="og:description" content="Summarized, privacy-preserving doctoral progress report on Generative AI reliance, cognitive offloading, and illusion of competence in computing education and software architecture (Universidad Nacional de Colombia · PLaS)." />
+  <meta property="og:url" content="https://rapejo.com/phd-progress/archive/report-2026-12-16.html" />
+  <style>
+    :root {
+      --bg-page: #f4f7fb;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --navy: #0f294a;
+      --navy-soft: #1e3a5f;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --g-blue: #1a73e8;
+      --g-blue-soft: #e8f0fe;
+      --g-blue-border: #aecbfa;
+      --g-green: #137333;
+      --g-green-bright: #1e8e3e;
+      --g-green-soft: #e6f4ea;
+      --g-green-border: #a8dab5;
+      --g-amber: #b06000;
+      --g-amber-bright: #f59e0b;
+      --g-amber-soft: #fef7e0;
+      --g-amber-border: #fde293;
+      --g-red: #c5221f;
+      --g-red-soft: #fce8e6;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 6px 20px rgba(15, 41, 74, 0.08);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', 'Plus Jakarta Sans', 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--g-blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.87em;
+      background: #eef2f7;
+      color: var(--navy);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    .g-ribbon {
+      display: grid;
+      grid-template-columns: 26fr 42fr 18fr 14fr;
+      height: 5px;
+      width: 100%;
+    }
+    .g-ribbon span:nth-child(1) { background: #1e8e3e; }
+    .g-ribbon span:nth-child(2) { background: #1a73e8; }
+    .g-ribbon span:nth-child(3) { background: #0f294a; }
+    .g-ribbon span:nth-child(4) { background: #f59e0b; }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 24px 36px;
+    }
+
+    /* Top utility bar: Back to Profile + Language Switcher */
+    .top-util-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      font-size: 12.2px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--navy);
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .back-link:hover { background: var(--g-blue-soft); color: var(--g-blue); text-decoration: none; border-color: var(--g-blue-border); }
+    .lang-pill-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      box-shadow: var(--shadow-sm);
+    }
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      transition: all 0.14s ease;
+    }
+    .lang-pill:hover { background: var(--bg-subtle); color: var(--navy); text-decoration: none; }
+    .lang-pill.is-current {
+      background: var(--navy);
+      color: #ffffff;
+    }
+    .privacy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--g-green);
+      background: var(--g-green-soft);
+      border: 1px solid var(--g-green-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* ================= EXECUTIVE HEADER ================= */
+    .exec-header {
+      background: linear-gradient(135deg, #0b1f3a 0%, #13315c 62%, #19457e 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 20px 26px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 14px;
+      position: relative;
+      overflow: hidden;
+    }
+    .exec-header::after {
+      content: "";
+      position: absolute;
+      right: -50px;
+      top: -60px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(30, 142, 62, 0.24) 0%, rgba(66, 133, 244, 0.18) 45%, rgba(66, 133, 244, 0) 72%);
+      pointer-events: none;
+    }
+    .exec-header code {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+    }
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-width: 280px;
+      flex: 1;
+    }
+    .acad-emblem {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 7px 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .acad-emblem svg { height: 48px; width: 48px; display: block; }
+    .title-group .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #bfdbfe;
+      margin-bottom: 3px;
+    }
+    .g-dots { display: inline-flex; gap: 3px; align-items: center; }
+    .g-dots i { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+    .title-group h1 {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+    .title-group .subtitle {
+      font-size: 12.3px;
+      color: #dbeafe;
+      margin-top: 4px;
+      line-height: 1.42;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 9px;
+    }
+    .cutoff-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 11.6px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    .cutoff-pill .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
+      flex-shrink: 0;
+    }
+    .btn-pdf-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .btn-pdf {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #ffffff;
+      color: var(--navy);
+      text-decoration: none;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 12.2px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn-pdf:hover { background: #eff6ff; transform: translateY(-1px); text-decoration: none; }
+    .btn-pdf svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .btn-pdf-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.13);
+      color: #ffffff;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 8px;
+      padding: 7.5px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .btn-pdf-ghost:hover { background: rgba(255, 255, 255, 0.24); text-decoration: none; }
+    .btn-pdf-ghost svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+    .header-meta-bar {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: #dbeafe;
+      position: relative;
+      z-index: 1;
+    }
+    .progress-wrap { display: flex; align-items: center; gap: 10px; }
+    .progress-track {
+      width: 140px; height: 7px;
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 999px; overflow: hidden;
+    }
+    .progress-fill {
+      width: 70%; height: 100%;
+      background: linear-gradient(90deg, #4ade80, #60a5fa);
+      border-radius: 999px;
+    }
+
+    .sync-banner {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      border-radius: 10px;
+      padding: 9px 14px;
+      margin-bottom: 14px;
+      font-size: 12.1px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .sync-banner strong { color: #0f294a; }
+    .sync-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #dbeafe;
+      color: #1d4ed8;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* ================= PRIMARY 4-TAB NAVIGATION ================= */
+    .tab-bar-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 6px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tabs-nav {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      flex: 1;
+    }
+    .nav-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.6px;
+      font-weight: 700;
+      padding: 9px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .nav-tab:hover { background: var(--bg-subtle); color: var(--navy); }
+    .nav-tab .tab-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .nav-tab[data-tab="exec"].active {
+      background: var(--navy);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(15, 41, 74, 0.22);
+    }
+    .nav-tab[data-tab="corpus"].active {
+      background: var(--g-green-soft);
+      color: var(--g-green);
+      border-color: var(--g-green-border);
+    }
+    .nav-tab[data-tab="vos"].active {
+      background: var(--g-amber-soft);
+      color: var(--g-amber);
+      border-color: var(--g-amber-border);
+    }
+    .nav-tab[data-tab="screen"].active {
+      background: var(--g-blue-soft);
+      color: var(--g-blue);
+      border-color: var(--g-blue-border);
+    }
+    .tab-pill-rag {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--g-green-soft);
+      color: var(--g-green);
+      white-space: nowrap;
+    }
+    .tab-pill-rag.amber { background: var(--g-amber-soft); color: var(--g-amber); }
+    .nav-tab[data-tab="exec"].active .tab-pill-rag {
+      background: rgba(74, 222, 128, 0.2);
+      color: #86efac;
+    }
+    .pdf-hint-inline {
+      font-size: 11px;
+      color: var(--text-muted);
+      padding-right: 8px;
+      white-space: nowrap;
+    }
+
+    /* ================= TAB PANELS ================= */
+    .tab-panel { display: none; animation: fadeIn 0.18s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .print-tab-banner { display: none; }
+
+    /* ================= SHARED COMPONENTS ================= */
+    .block { margin-bottom: 16px; }
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .section-accent {
+      width: 4px; height: 18px; border-radius: 999px;
+      background: var(--g-blue); display: inline-block;
+    }
+    .section-badge {
+      font-size: 11.2px; font-weight: 700;
+      padding: 4px 11px; border-radius: 999px;
+      background: var(--g-blue-soft); color: var(--g-blue);
+      border: 1px solid var(--g-blue-border);
+    }
+    .rag-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 12px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 800;
+      background: var(--g-green-soft); color: var(--g-green);
+      border: 1px solid var(--g-green-bright);
+      white-space: nowrap;
+    }
+    .rag-pill.amber {
+      background: var(--g-amber-soft); color: var(--g-amber);
+      border-color: var(--g-amber-bright);
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card.tint-blue { background: #f4f8ff; border-color: #d2e3fc; }
+    .card.tint-amber { background: #fffdf5; border-color: #fde68a; }
+    .card.tint-green { background: #f3fbf6; border-color: #bbf7d0; }
+    .card-title-row {
+      display: flex; align-items: center; gap: 9px;
+      font-size: 14px; font-weight: 800; color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .icon-badge {
+      min-width: 26px; height: 26px; border-radius: 999px;
+      padding: 0 7px;
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0; font-size: 11px; font-weight: 800; white-space: nowrap;
+    }
+    .icon-badge.green { background: var(--g-green-soft); color: var(--g-green); }
+    .icon-badge.amber { background: var(--g-amber-soft); color: var(--g-amber); }
+    .icon-badge.blue { background: var(--g-blue-soft); color: var(--g-blue); }
+
+    ul.exec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    ul.exec-list li {
+      position: relative;
+      padding-left: 15px;
+      font-size: 12.6px;
+      color: var(--text-secondary);
+      line-height: 1.46;
+    }
+    ul.exec-list li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 7px;
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--g-blue);
+    }
+    .bullet-amber li::before { background: var(--g-amber-bright) !important; }
+    .bullet-green li::before { background: var(--g-green-bright) !important; }
+    .bullet-slate li::before { background: #64748b !important; }
+    ul.exec-list li strong { color: var(--text-primary); font-weight: 700; }
+
+    /* KPI Pills */
+    .kpi-grid-5 {
+      display: grid;
+      grid-template-columns: 1.35fr repeat(4, 1fr);
+      gap: 11px;
+      margin-bottom: 14px;
+    }
+    .kpi-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .kpi-pill.overall {
+      background: var(--g-green-soft);
+      border: 1.5px solid var(--g-green-bright);
+    }
+    .kpi-pill.attention {
+      background: #fffdf5;
+      border: 1px solid var(--g-amber-border);
+    }
+    .kpi-label {
+      font-size: 10px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 2px;
+    }
+    .kpi-pill.overall .kpi-label { color: #1e4620; }
+    .kpi-value { font-size: 17px; font-weight: 800; color: var(--navy); line-height: 1.15; }
+    .kpi-pill.overall .kpi-value { color: var(--g-green); }
+    .kpi-pill.attention .kpi-value { color: var(--g-amber); }
+    .kpi-sub { font-size: 11px; color: var(--text-muted); margin-top: 3px; line-height: 1.3; }
+    .kpi-trend {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: #f1f5f9; color: #475569;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      font-size: 12px; font-weight: 800;
+    }
+    .kpi-pill.overall .kpi-trend { background: rgba(19, 115, 51, 0.14); color: var(--g-green); }
+    .kpi-pill.attention .kpi-trend { background: var(--g-amber-soft); color: var(--g-amber); }
+
+    /* 3 Clickable Area Cards */
+    .area-glance-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--g-blue);
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .area-glance-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .area-glance-card.corpus { border-top-color: #2e9e4f; }
+    .area-glance-card.vos { border-top-color: #f59e0b; }
+    .area-glance-card.screen { border-top-color: #4285f4; }
+    .area-glance-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .area-glance-title { font-size: 14px; font-weight: 800; color: var(--navy); }
+    .area-glance-leads { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+    .area-metric-highlight {
+      background: var(--bg-subtle);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      line-height: 1.42;
+    }
+    .area-metric-highlight strong { color: var(--navy); }
+    .area-glance-btn {
+      align-self: flex-start;
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .area-glance-btn:hover { background: var(--g-blue-soft); border-color: var(--g-blue-border); color: var(--g-blue); }
+
+    /* Gantt Roadmap */
+    .gantt-scroll { overflow-x: auto; }
+    .gantt-grid {
+      min-width: 900px;
+      display: grid;
+      grid-template-columns: 185px repeat(9, 1fr);
+      gap: 4px;
+      align-items: stretch;
+    }
+    .g-head-label {
+      font-size: 10px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--text-muted);
+      display: flex; align-items: center; padding: 4px;
+    }
+    .g-week-head { text-align: center; padding: 5px 2px; border-radius: 7px; border: 1px solid transparent; }
+    .g-week-head .wk { font-size: 10.8px; font-weight: 800; color: #475569; }
+    .g-week-head .dt { font-size: 9px; color: #64748b; }
+    .g-week-head.done { background: var(--g-green-soft); border-color: var(--g-green-border); }
+    .g-week-head.done .wk, .g-week-head.done .dt { color: var(--g-green); font-weight: 700; }
+    .g-week-head.current {
+      background: var(--g-blue); border-color: #1558b0;
+      box-shadow: 0 2px 7px rgba(26, 115, 232, 0.25);
+    }
+    .g-week-head.current .wk, .g-week-head.current .dt { color: #ffffff; }
+    .current-tag {
+      display: inline-block; background: #d93025; color: #ffffff;
+      font-size: 8px; font-weight: 800; padding: 1px 4px; border-radius: 3px; margin-bottom: 1px;
+    }
+    .g-track-name { font-size: 11.4px; font-weight: 700; color: var(--text-primary); display: flex; align-items: center; padding: 6px 4px; }
+    .g-bar {
+      border-radius: 6px; padding: 6px 6px;
+      font-size: 10px; font-weight: 700; color: #ffffff;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; line-height: 1.22;
+    }
+    .g-bar.done { background: #1e8e3e; }
+    .g-bar.active { background: #1a73e8; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.35); }
+    .g-bar.amber { background: #d97706; }
+    .g-bar.planned { background: #64748b; }
+    .g-bar.navy { background: #1e3a5f; }
+
+    .milestones-bar {
+      margin-top: 10px; padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      display: grid; grid-template-columns: 185px repeat(5, 1fr); gap: 7px; align-items: center;
+    }
+    .ms-item {
+      display: flex; align-items: center; gap: 6px;
+      background: var(--bg-subtle); border: 1px solid var(--border);
+      border-radius: 7px; padding: 5px 8px; font-size: 10.5px;
+    }
+    .ms-item.done { background: var(--g-green-soft); border-color: var(--g-green-border); }
+    .ms-diamond { width: 8px; height: 8px; transform: rotate(45deg); flex-shrink: 0; }
+    .ms-item.done .ms-diamond { background: var(--g-green); }
+    .ms-item.amber .ms-diamond { background: var(--g-amber-bright); }
+    .ms-item.blue .ms-diamond { background: var(--g-blue); }
+    .ms-item.red .ms-diamond { background: #ea4335; }
+    .ms-title { font-weight: 800; color: var(--text-primary); line-height: 1.15; }
+    .ms-item.done .ms-title { color: var(--g-green); }
+    .ms-date { font-size: 9.5px; color: var(--text-muted); }
+
+    /* Meeting points list */
+    .meeting-list { display: flex; flex-direction: column; gap: 8px; }
+    .meeting-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 8px 11px; border-radius: 9px;
+      background: var(--bg-subtle); border: 1px solid var(--border);
+      font-size: 12px;
+    }
+    .meeting-date {
+      min-width: 72px; text-align: center;
+      background: var(--g-blue-soft); color: var(--g-blue);
+      border: 1px solid var(--g-blue-border); border-radius: 6px;
+      padding: 4px 5px; font-size: 9.8px; font-weight: 800; line-height: 1.2; flex-shrink: 0;
+    }
+    .meeting-date.green { background: var(--g-green-soft); color: var(--g-green); border-color: var(--g-green-border); }
+    .meeting-date.amber { background: var(--g-amber-soft); color: var(--g-amber); border-color: var(--g-amber-border); }
+
+    /* Track Headers & Stat Tiles */
+    .track-hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--g-blue);
+      border-radius: var(--radius-lg);
+      padding: 15px 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .track-hero.corpus { border-left-color: #2e9e4f; }
+    .track-hero.vos { border-left-color: #f59e0b; }
+    .track-hero.screen { border-left-color: #4285f4; }
+    .track-hero h2 { font-size: 17.5px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .track-meta-line { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--text-secondary); }
+    .track-meta-line strong { color: var(--text-primary); }
+
+    .stat-tile {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--g-blue);
+      border-radius: 12px;
+      padding: 13px 15px;
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-tile.green { border-top-color: #2e9e4f; }
+    .stat-tile.amber { border-top-color: #f59e0b; }
+    .stat-tile.warn { border-top-color: #d97706; background: #fffdf5; }
+    .stat-tile .num { font-size: 21px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.15; }
+    .stat-tile.green .num { color: var(--g-green); }
+    .stat-tile.amber .num, .stat-tile.warn .num { color: var(--g-amber); }
+    .stat-tile .lbl { font-size: 12px; font-weight: 700; color: var(--text-primary); margin-top: 4px; }
+    .stat-tile .sub { font-size: 11px; color: var(--text-muted); margin-top: 2px; line-height: 1.32; }
+
+    /* Visual Bar Charts */
+    .bar-list { display: flex; flex-direction: column; gap: 9px; }
+    .bar-row-head { display: flex; justify-content: space-between; font-size: 11.8px; margin-bottom: 3px; gap: 8px; }
+    .bar-row-head .lbl { font-weight: 600; color: var(--text-primary); }
+    .bar-row-head .val { font-weight: 800; color: var(--navy); white-space: nowrap; }
+    .bar-bg { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+    .bar-meta { font-size: 10.5px; color: var(--text-muted); margin-top: 2px; }
+
+    /* 5-Column Strip */
+    .blocks-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; margin-bottom: 14px; }
+    .block-chip { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px; font-size: 11.5px; }
+    .block-chip .b-num { font-size: 10px; font-weight: 800; color: var(--g-green); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 3px; }
+    .block-chip > strong { display: block; color: var(--navy); font-size: 12.4px; margin-bottom: 2px; }
+    .block-chip span { color: var(--text-muted); font-size: 10.8px; line-height: 1.35; display: block; }
+    .block-chip span strong { display: inline; color: var(--text-primary); font-size: inherit; }
+
+    /* Compact Data Table */
+    .data-table-wrap { overflow-x: auto; }
+    table.exec-table { width: 100%; border-collapse: collapse; font-size: 11.7px; }
+    table.exec-table th {
+      text-align: left; font-size: 10px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.04em; color: var(--text-muted); padding: 7px 9px;
+      border-bottom: 1.5px solid var(--border-strong); background: var(--bg-subtle);
+    }
+    table.exec-table td { padding: 7px 9px; border-bottom: 1px solid var(--border); color: var(--text-secondary); vertical-align: top; }
+    table.exec-table tr:last-child td { border-bottom: none; }
+    table.exec-table td.num, table.exec-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .badge-chip { display: inline-block; font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+    .badge-chip.green { background: var(--g-green-soft); color: var(--g-green); }
+    .badge-chip.blue { background: var(--g-blue-soft); color: var(--g-blue); }
+    .badge-chip.amber { background: var(--g-amber-soft); color: var(--g-amber); }
+    .badge-chip.slate { background: #f1f5f9; color: #475569; }
+
+    /* VOSviewer Gallery Grid */
+    .vos-gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; margin-bottom: 14px; }
+    .vos-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 11px;
+      overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .vos-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .vos-thumb-btn { border: none; background: #ffffff; padding: 6px; cursor: zoom-in; border-bottom: 1px solid var(--border); display: block; width: 100%; }
+    .vos-thumb-btn img { width: 100%; height: 130px; object-fit: contain; display: block; }
+    .vos-card-body { padding: 9px 11px; font-size: 11.2px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .vos-card-body strong { color: var(--navy); font-size: 11.8px; }
+    .vos-card-body p { color: var(--text-muted); font-size: 10.8px; line-height: 1.32; }
+    .vos-card-body a { font-size: 10.8px; font-weight: 700; margin-top: auto; }
+
+    /* Relevant Documents & Policy Grid */
+    .doc-link-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+    .doc-link-card {
+      display: flex; flex-direction: column; gap: 3px;
+      background: var(--bg-subtle); border: 1px solid var(--border); border-left: 3.5px solid var(--g-blue);
+      border-radius: 9px; padding: 9px 11px; font-size: 11.5px; color: var(--text-secondary);
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .doc-link-card:hover { background: #eff6ff; border-color: var(--g-blue-border); text-decoration: none; }
+    .doc-link-card.pub { border-left-color: #1e8e3e; }
+    .doc-link-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .doc-link-head strong { color: var(--navy); font-size: 11.8px; }
+    .doc-link-card span.desc { font-size: 10.9px; color: var(--text-muted); line-height: 1.34; }
+
+    .policy-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .policy-item {
+      background: var(--bg-subtle); border: 1px solid var(--border); border-left: 3.5px solid var(--g-blue);
+      border-radius: 9px; padding: 8px 10px; font-size: 11.4px;
+    }
+    .policy-item.p0 { border-left-color: #d97706; background: #fffdf5; }
+    .policy-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 2px; }
+    .policy-head strong { color: var(--navy); font-size: 11.7px; }
+    .policy-item p { color: var(--text-secondary); font-size: 10.9px; line-height: 1.35; }
+
+    /* Callout Bar */
+    .callout-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 12px; margin-top: 14px; }
+    .callout-box { border-radius: 10px; padding: 11px 14px; font-size: 12px; line-height: 1.44; }
+    .callout-box.next-corpus { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
+    .callout-box.next-vos { background: #fffbeb; border: 1px solid #fde68a; color: #78350f; }
+    .callout-box.next-screen { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; }
+    .callout-box.dep { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; }
+
+    /* Lightbox */
+    .lightbox {
+      display: none; position: fixed; inset: 0; background: rgba(11, 31, 58, 0.85);
+      z-index: 9999; padding: 24px; align-items: center; justify-content: center;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      background: #ffffff; border-radius: 14px; max-width: 1080px; width: 100%; max-height: 90vh;
+      display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+    .lightbox-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 11px 16px; background: var(--navy); color: #ffffff; font-size: 13px; font-weight: 700;
+    }
+    .lightbox-close {
+      background: rgba(255,255,255,0.16); color: #ffffff; border: none;
+      border-radius: 6px; padding: 4px 10px; font-weight: 700; cursor: pointer; font-family: inherit;
+    }
+    .lightbox-body { padding: 14px; overflow: auto; text-align: center; background: #ffffff; }
+    .lightbox-body img { max-width: 100%; max-height: 75vh; height: auto; display: inline-block; }
+
+    /* Footer */
+    .exec-footer {
+      margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--border-strong);
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; font-size: 11.4px; color: var(--text-muted);
+    }
+    .footer-brand { display: flex; align-items: center; gap: 9px; font-weight: 700; color: var(--navy); }
+
+    @media screen and (max-width: 980px) {
+      .kpi-grid-5, .grid-4, .blocks-5, .vos-gallery { grid-template-columns: repeat(2, 1fr); }
+      .grid-2, .grid-3, .callout-grid, .policy-grid, .doc-link-grid { grid-template-columns: 1fr; }
+      .milestones-bar { grid-template-columns: 1fr 1fr; }
+      .pdf-hint-inline { display: none; }
+      .header-actions { align-items: flex-start; }
+    }
+    @media screen and (max-width: 600px) {
+      .kpi-grid-5, .grid-4, .blocks-5, .vos-gallery { grid-template-columns: 1fr; }
+      .container { padding: 14px 14px 28px; }
+    }
+
+    @media print {
+      @page { size: letter landscape; margin: 6mm 8mm; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      body { background: #ffffff !important; font-size: 9.4px; line-height: 1.34; }
+      .no-print, .top-util-bar, .tab-bar-wrap, .btn-pdf-group, .area-glance-btn, .lightbox { display: none !important; }
+      .container { max-width: 100%; padding: 0; margin: 0; }
+      .exec-header { padding: 10px 14px; margin-bottom: 7px; box-shadow: none; border-radius: 10px; }
+      .acad-emblem { padding: 4px 6px; }
+      .acad-emblem svg { height: 32px; width: 32px; }
+      .title-group .kicker { font-size: 9px; margin-bottom: 2px; }
+      .title-group h1 { font-size: 15px; }
+      .title-group .subtitle { font-size: 9.8px; margin-top: 2px; }
+      .cutoff-pill { font-size: 9.4px; padding: 3px 10px; }
+      .header-meta-bar { margin-top: 7px; padding-top: 6px; font-size: 9.6px; }
+      .sync-banner { margin-bottom: 7px; padding: 5px 10px; font-size: 9.4px; }
+      .tab-panel { display: block !important; animation: none !important; }
+      .tab-panel.print-break { page-break-before: always; break-before: page; }
+      .print-tab-banner {
+        display: flex !important; align-items: center; justify-content: space-between;
+        padding: 5px 11px; margin-bottom: 7px; border-radius: 7px;
+        background: #0f294a; color: #ffffff; font-size: 10px; font-weight: 700;
+      }
+      .track-hero { padding: 9px 13px; margin-bottom: 7px; box-shadow: none; }
+      .track-hero h2 { font-size: 13.8px; margin-bottom: 2px; }
+      .track-meta-line { font-size: 9.5px; gap: 10px; }
+      .block { margin-bottom: 7px; }
+      .card, .stat-tile, .area-glance-card, .vos-card {
+        box-shadow: none; padding: 8px 11px; border-radius: 9px;
+        break-inside: avoid; page-break-inside: avoid;
+      }
+      .card-title-row { font-size: 11.2px; margin-bottom: 6px; }
+      .section-head { margin-bottom: 6px; }
+      .section-title { font-size: 11.8px; }
+      .kpi-grid-5 { grid-template-columns: 1.35fr repeat(4, 1fr) !important; gap: 6px; margin-bottom: 7px; }
+      .kpi-pill { padding: 6px 9px; box-shadow: none; }
+      .kpi-label { font-size: 8.4px; }
+      .kpi-value { font-size: 12.8px; }
+      .kpi-sub { font-size: 8.8px; margin-top: 1px; }
+      .kpi-trend { width: 22px; height: 22px; font-size: 10px; }
+      .grid-2 { grid-template-columns: 1fr 1fr !important; gap: 8px; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr) !important; gap: 8px; }
+      .grid-4 { grid-template-columns: repeat(4, 1fr) !important; gap: 7px; }
+      .blocks-5 { grid-template-columns: repeat(5, 1fr) !important; gap: 6px; margin-bottom: 7px; }
+      .block-chip { padding: 6px 8px; }
+      .block-chip > strong { font-size: 10.4px; }
+      .block-chip span { font-size: 8.8px; }
+      .vos-gallery { grid-template-columns: repeat(4, 1fr) !important; gap: 6px; margin-bottom: 6px; }
+      .vos-card { padding: 0; }
+      .vos-thumb-btn { padding: 3px; }
+      .vos-thumb-btn img { height: 66px; }
+      .vos-card-body { padding: 5px 7px; gap: 2px; }
+      .vos-card-body strong { font-size: 9.8px; }
+      .vos-card-body p { font-size: 8.6px; line-height: 1.24; }
+      .vos-card-body a { display: none; }
+      .stat-tile .num { font-size: 14.8px; }
+      .stat-tile .lbl { font-size: 9.8px; margin-top: 2px; }
+      .stat-tile .sub { font-size: 8.8px; }
+      .area-glance-card { gap: 5px; }
+      .area-glance-title { font-size: 11.4px; }
+      .area-metric-highlight { font-size: 9.6px; padding: 5px 8px; margin-top: 4px !important; }
+      ul.exec-list { gap: 3.5px; }
+      ul.exec-list li { font-size: 9.4px; line-height: 1.3; padding-left: 11px; }
+      ul.exec-list li::before { top: 5px; width: 4.5px; height: 4.5px; }
+      .meeting-list { gap: 4.5px; }
+      .meeting-item { padding: 5px 8px; font-size: 9.4px; }
+      .meeting-date { min-width: 58px; font-size: 8.2px; padding: 3px 4px; }
+      .gantt-scroll { overflow: visible; }
+      .gantt-grid { min-width: 0; width: 100%; grid-template-columns: 148px repeat(9, 1fr); gap: 3px; }
+      .g-track-name { font-size: 9.4px; padding: 3px; }
+      .g-bar { font-size: 8.4px; padding: 4px 3px; }
+      .g-week-head { padding: 3px 2px; }
+      .g-week-head .wk { font-size: 9px; }
+      .g-week-head .dt { font-size: 7.5px; }
+      .milestones-bar { margin-top: 6px; padding-top: 6px; grid-template-columns: 148px repeat(5, 1fr) !important; gap: 5px; }
+      .ms-item { padding: 3px 6px; font-size: 8.6px; }
+      .ms-date { font-size: 7.8px; }
+      .bar-list { gap: 5.5px; }
+      .bar-row-head { font-size: 9.6px; }
+      .bar-bg { height: 6px; }
+      .bar-meta { font-size: 8.6px; }
+      table.exec-table { font-size: 9.3px; }
+      table.exec-table th { font-size: 8.3px; padding: 4px 6px; }
+      table.exec-table td { padding: 4px 6px; }
+      .policy-grid, .doc-link-grid { grid-template-columns: 1fr 1fr !important; gap: 6px; }
+      .policy-item, .doc-link-card { padding: 6px 8px; }
+      .policy-head strong, .doc-link-head strong { font-size: 9.6px; }
+      .policy-item p, .doc-link-card span.desc { font-size: 8.8px; line-height: 1.26; }
+      .callout-grid { grid-template-columns: 1.55fr 1fr !important; margin-top: 6px; gap: 7px; break-inside: avoid; page-break-inside: avoid; }
+      .callout-box { padding: 6px 9px; font-size: 9px; line-height: 1.28; break-inside: avoid; page-break-inside: avoid; }
+      .exec-footer { margin-top: 7px; padding-top: 6px; font-size: 8.8px; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="g-ribbon"><span></span><span></span><span></span><span></span></div>
+
+  <div class="container">
+    <!-- TOP UTILITY BAR: PROFILE LINK + LANGUAGE SWITCHER -->
+    <div class="top-util-bar no-print">
+      <a class="back-link" href="../../">&larr; Back to Profile</a>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span class="privacy-badge">✓ Public Summary · PII-Free</span>
+        <nav class="lang-pill-group" aria-label="Language switcher">
+          <a class="lang-pill" href="../" hreflang="en">Current EN</a>
+          <a class="lang-pill" href="../../es/phd-progress/" hreflang="es">ES</a>
+          <a class="lang-pill" href="../../pt/phd-progress/" hreflang="pt-BR">PT</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- EXECUTIVE HEADER -->
+    <header class="exec-header">
+      <div class="header-top">
+        <div class="brand-lockup">
+          <div class="acad-emblem" aria-label="UNAL PLaS">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UNAL PLaS Academic Emblem">
+              <rect x="4" y="4" width="56" height="56" rx="12" fill="#0f294a"/>
+              <path d="M12 22L32 13L52 22L32 31L12 22Z" fill="#4ade80"/>
+              <path d="M18 27.5V39.5C18 43.2 24.3 46.5 32 46.5C39.7 46.5 46 43.2 46 39.5V27.5L32 34L18 27.5Z" fill="#ffffff" fill-opacity="0.94"/>
+              <path d="M49 23.5V36.5" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="49" cy="38.5" r="2.6" fill="#fbbf24"/>
+              <text x="32" y="56.5" text-anchor="middle" fill="#bfdbfe" font-size="7.5" font-weight="800" font-family="Inter, Segoe UI, sans-serif" letter-spacing="0.8">UNAL · PLaS</text>
+            </svg>
+          </div>
+          <div class="title-group">
+            <div class="kicker">
+              <span class="g-dots">
+                <i style="background:#4ade80"></i>
+                <i style="background:#60a5fa"></i>
+                <i style="background:#fbbf24"></i>
+                <i style="background:#f87171"></i>
+              </span>
+              Universidad Nacional de Colombia · PLaS Research Group · Doctoral Research Progress
+            </div>
+            <h1>Systematic Literature Review (SLR v3) · Executive Progress Report</h1>
+            <div class="subtitle">Generative AI-Induced Illusion of Competence, Cognitive Offloading, and Overreliance in Computing Education &amp; Software Architecture<br/><strong>Doctoral Researcher:</strong> Roger Ramírez Espejo &nbsp;·&nbsp; <strong>Program:</strong> Ph.D. in Engineering — Systems &amp; Computing (UNAL)</div>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <div class="cutoff-pill">
+            <span class="dot"></span>
+            Last Advisory Review: Dec 3, 2026 &nbsp;|&nbsp; Updated: Dec 16, 2026 (Cumulative)
+          </div>
+          <div class="btn-pdf-group no-print">
+            <a class="btn-pdf-ghost" href="https://github.com/roger8849/ai-illusion-of-competence/tree/v3-baseline" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              Research Repo
+            </a>
+            <button type="button" class="btn-pdf" onclick="window.print()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Export / Print PDF
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-meta-bar">
+        <div><strong>Current Phase:</strong> 30-Record Pilot Adjudicated + First-Pass Ti/Ab Screening (<code>n = 3,695</code>) &rarr; Human Triage &amp; Policy Alignment (<code>D1–D7</code>) &nbsp;·&nbsp; <strong>Next Milestone:</strong> Human-Overseen Ti/Ab Closure (Dec 24, 2026)</div>
+        <div class="progress-wrap">
+          <span>Asana SLR v3 Progress: <strong>21 / 30 milestones (70%)</strong></span>
+          <div class="progress-track"><div class="progress-fill"></div></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ARCHIVE NOTICE BANNER -->
+    <div class="sync-banner" style="background:#fffbeb; border-color:#fde68a; color:#78350f;">
+      <div>
+        <span class="sync-tag" style="background:#fef3c7; color:#b45309;">Archived Snapshot</span>
+        &nbsp;<strong>Archived Snapshot &middot; SLR v3 Cycle (Dec 3 &ndash; Dec 16, 2026).</strong> Superseded by the new v4 cycle following the Dec 17, 2026 advisory review.
+      </div>
+      <a href="../" style="font-size:11.5px; font-weight:800; color:#b45309; white-space:nowrap;">View Current Report &rarr;</a>
+    </div>
+
+    <!-- CUMULATIVE SYNC BANNER -->
+    <div class="sync-banner">
+      <div>
+        <span class="sync-tag">Cumulative Mode</span>
+        &nbsp;No new doctoral advisory review session has been logged since <strong>December 3, 2026</strong>. This report aggregates <strong>all verified progress</strong> across the SLR roadmap (Asana), research pipeline repository, and manuscript drafts through <strong>December 16, 2026</strong>.
+      </div>
+      <div style="font-size:11.2px; font-weight:700; color:#1e40af;">Summarized public edition · Zero PII</div>
+    </div>
+
+    <!-- PRIMARY 4-TAB NAVIGATION -->
+    <div class="tab-bar-wrap no-print">
+      <nav class="tabs-nav" id="primaryTabs" role="tablist">
+        <button type="button" class="nav-tab active" role="tab" aria-selected="true" data-tab="exec"><span>Executive Summary</span><span class="tab-pill-rag">ON TRACK</span></button> <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="corpus"><span class="tab-dot" style="background:#2e9e4f;"></span><span>Corpus v3 &amp; PRISMA</span></button> <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="vos"><span class="tab-dot" style="background:#f59e0b;"></span><span>VOSviewer Bibliometrics</span></button> <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="screen"><span class="tab-dot" style="background:#4285f4;"></span><span>Screening, Asana &amp; Docs</span></button>
+      </nav>
+      <div class="pdf-hint-inline">Printing to PDF exports all 4 sections cleanly in landscape</div>
+    </div>
+
+    <!-- ==================================================================
+         TAB 1: EXECUTIVE SUMMARY
+         ================================================================== -->
+    <section class="tab-panel active" id="panel-exec" data-panel="exec" role="tabpanel">
+      <div class="block">
+        <div class="kpi-grid-5">
+          <div class="kpi-pill overall"><div><div class="kpi-label">SLR v3 Program Health</div><div class="kpi-value">On Track · Green</div><div class="kpi-sub">5/5 Dec 3 items resolved · +21 since Dec 3 (+18 past 7d)</div></div><div class="kpi-trend"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg></div></div> <div class="kpi-pill"><div><div class="kpi-label">Asana Task Progress</div><div class="kpi-value">21 / 30 (70%)</div><div class="kpi-sub">56/65 total SLR tasks (86%) · 9 active in v3-5</div></div><div class="kpi-trend">✓</div></div> <div class="kpi-pill"><div><div class="kpi-label">v3 Candidate Corpus</div><div class="kpi-value">3,695 unique</div><div class="kpi-sub">7,938 identified (5 DBs) · 2.03&times; vs. v2</div></div><div class="kpi-trend">↑</div></div> <div class="kpi-pill"><div><div class="kpi-label">VOSviewer Maps v3</div><div class="kpi-value">9 / 9 Complete</div><div class="kpi-sub">3 curated thesauri · 0 MeSH check-tag noise</div></div><div class="kpi-trend">✓</div></div> <div class="kpi-pill attention"><div><div class="kpi-label">Human Review Queue</div><div class="kpi-value">1,035 (28.0%)</div><div class="kpi-sub">117 P0 critical · 712 resolved via D1 policy</div></div><div class="kpi-trend">!</div></div>
+        </div>
+      </div>
+
+      <!-- Last Meeting Discussion Points + Key Advances -->
+      <div class="block grid-2">
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge green">✓</span>
+            Points Discussed in Last Advisory Review (Dec 3, 2026) &amp; Resolution
+          </div>
+          <div class="meeting-list">
+            <div class="meeting-item"><div class="meeting-date green">RESOLVED<br/>Dec 5–12</div><div><strong>Expand technology, cognitive &amp; SE query blocks</strong><br/><span style="color:#64748b;">Added modern model families (Gemini, Claude, DeepSeek), reliance/SRL constructs (cognitive offloading, overconfidence, skill degradation), and SE testing/maintenance terms across Q01–Q06.</span></div></div>
+            <div class="meeting-item"><div class="meeting-date green">RESOLVED<br/>Dec 5</div><div><strong>Tighten introductory programming scope (Q02-INTRO)</strong><br/><span style="color:#64748b;">Excluded overly broad computational thinking terms and removed debugging terms to preserve conceptual focus on introductory programming fundamentals.</span></div></div>
+            <div class="meeting-item"><div class="meeting-date green">RESOLVED<br/>Dec 12</div><div><strong>Standardize bibliographic search fields across all 5 databases</strong><br/><span style="color:#64748b;">Enforced Title + Abstract + Keywords retrieval uniformly across Scopus, Web of Science, IEEE Xplore, ACM Digital Library (expanded beyond Abstract-only), and ERIC.</span></div></div>
+            <div class="meeting-item"><div class="meeting-date green">RESOLVED<br/>Dec 7</div><div><strong>Formalize inclusion/exclusion protocol &amp; remove automatic EC7</strong><br/><span style="color:#64748b;">Locked IC1–IC4b, EC1–EC6 (explicitly excluding preprints, theses, book chapters, and front matter), and routed abstractless records (n = 6) to manual DOI verification instead of auto-exclusion.</span></div></div>
+            <div class="meeting-item"><div class="meeting-date green">RESOLVED<br/>Dec 12–15</div><div><strong>Rerun full v3 corpus, VOSviewer maps &amp; pilot calibration</strong><br/><span style="color:#64748b;">Completed deterministic deduplication (7,938 &rarr; 3,695), regenerated all 9 VOSviewer v3 maps, executed the 30-record blind pilot, and prepared triage decisions D1–D7 for the next review.</span></div></div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          <div class="card tint-blue">
+            <div class="card-title-row">
+              <span class="icon-badge blue">↑</span>
+              Key Advances Achieved Since Dec 3 (Updated Dec 16, 2026)
+            </div>
+            <ul class="exec-list">
+              <li><strong>v2 Baseline Frozen &amp; v3 Corpus Built (Completed):</strong> Tagged immutable <code>v2-baseline</code> on <code>main</code>, executed 32 native exports across 5 databases (0 parser errors), and deduplicated <strong>7,938 &rarr; 3,695 unique candidates</strong> with zero unresolved manual pairs and zero authorless false merges.</li>
+            <li><strong>Exploratory Bibliometrics v3 Regenerated (Completed):</strong> Built 3 single-pass curated thesauri (764 keyword merges + 42 MeSH removals; 311 author merges; 108+224 term rules) and regenerated all <strong>9 VOSviewer v3 maps</strong> (<code>M01–M06</code> + variants) with a full v2-vs-v3 comparative brief.</li>
+            <li><strong>30-Record Blind Pilot &amp; 5D Automated First Pass (Completed / In Adjudication):</strong> Achieved <strong>81.5% binary agreement (&kappa; = 0.634)</strong> and 100% track/subfield agreement on mutually included pilot studies; calibrated prompt <code>v3.1</code>, screened all <strong>3,695 records</strong> (2,660 auto-decided; 1,035 triaged in <code>7ce1caa</code> into <code>P0/P1/P2</code>).</li>
+            <li><strong>SLR Manuscript Draft Updated (Draft v3):</strong> Updated Sections <code>1.1–1.5</code> (search architecture), <code>2.1–2.6</code> (locked criteria, PRISMA 2020/PRISMA-S tables, pilot calibration), and <code>3.1–3.5</code> (VOSviewer v3 exploratory synthesis).</li>
+            </ul>
+          </div>
+
+          <div class="card tint-amber">
+            <div class="card-title-row">
+              <span class="icon-badge amber">!</span>
+              Focus Points &amp; Advisory Decisions Ahead (Next Review)
+            </div>
+            <ul class="exec-list bullet-amber">
+              <li><strong>Policy Decision <code>D1</code> — Track B Strictness (<code>IC4b</code> vs. <code>EC3</code>):</strong> Provisional Track B yields <strong>696 includes</strong> (2.4&times; Track A = 292). Recommended Option A (Strict Track B): retain only validated reliance/offloading scales and transferable cognitive mechanisms, systematically resolving <strong>712 of 1,035</strong> human-queue records.</li>
+            <li><strong>Priority Individual Review <code>P0</code> (117 records, ~70 min):</strong> Verify 6 abstractless DOIs (<code>D7</code>, incl. <em>Metacognitive Laziness Scale</em>), 35 Architecture records (<code>Q04/Q05</code>), 30 SE/Specification records (<code>Q03/BR4</code>), and 46 Computing Education records.</li>
+            <li><strong>Edge-Case Governance (<code>D3–D6</code>):</strong> Lock <code>EC6 &gt; BR1</code> precedence for edited book chapters, <code>EC2</code> for benchmark-only systems without human studies, <code>EC5</code> for pure TAM/adoption surveys, and subgroup checks for pooled pre-GenAI/GenAI meta-analyses.</li>
+            <li><strong>Evidence Honesty Guardrail:</strong> Current counts (<code>1,110</code> provisional automated includes; <code>1 SW_ARCH</code>, <code>2 SOL_ARCH</code>) are <strong>pre-human adjudication and pre-full-text</strong>; research-gap claims require completing Ti/Ab adjudication, full-text eligibility, and snowballing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Workstream Glance Cards -->
+      <div class="block grid-3">
+        <div class="area-glance-card corpus"><div><div class="area-glance-top"><div><div class="area-glance-title">Workstream 1 · Corpus v3 &amp; PRISMA</div><div class="area-glance-leads">5 Databases · 32 Exports · Deterministic Python Pipeline</div></div><span class="tab-pill-rag">COMPLETED</span></div><div class="area-metric-highlight" style="margin-top:9px;"><strong>7,938 &rarr; 3,695 unique</strong> (-4,243 dup., 0 pending) · <code>Q03–Q05</code> grew <strong>2.14&times;</strong> (106 &rarr; 227) · <code>Q06</code> grew <strong>2.50&times;</strong> (508 &rarr; 1,268).</div></div><button type="button" class="area-glance-btn no-print" data-jump="corpus">View PRISMA &amp; Corpus &rarr;</button></div>
+        <div class="area-glance-card vos"><div><div class="area-glance-top"><div><div class="area-glance-title">Workstream 2 · VOSviewer Bibliometrics</div><div class="area-glance-leads">9 Maps v3 · 3 Curated Thesauri · 4 Construct Families</div></div><span class="tab-pill-rag">COMPLETED</span></div><div class="area-metric-highlight" style="margin-top:9px;"><strong>M01: 851 KW / 15 clusters</strong> (0 MeSH) · <strong>M04: 215 connected authors</strong> (10.75&times;) · Median year <strong>2025.59</strong> shifting to scaffolding &amp; scales.</div></div><button type="button" class="area-glance-btn no-print" data-jump="vos">View Maps &amp; Constructs &rarr;</button></div>
+        <div class="area-glance-card screen"><div><div class="area-glance-top"><div><div class="area-glance-title">Workstream 3 · Screening, Asana &amp; Docs</div><div class="area-glance-leads">Pilot &kappa; = 0.634 · 5D v3.1 · 21/30 Asana v3 Done</div></div><span class="tab-pill-rag amber">IN ADJUDICATION</span></div><div class="area-metric-highlight" style="margin-top:9px;"><strong>3,695 first-pass screened:</strong> 2,660 auto + <strong>1,035 human queue</strong> (117 P0 · 152 P1 · 766 P2) · 9 upcoming milestones in Asana.</div></div><button type="button" class="area-glance-btn no-print" data-jump="screen">View Screening, Asana &amp; Docs &rarr;</button></div>
+      </div>
+
+      <!-- SLR v3 Execution Roadmap -->
+      <div class="block card">
+        <div class="section-head">
+          <div class="section-title"><span class="section-accent"></span> SLR v3 Execution Roadmap (Synced with Asana · Dec 5, 2026 – Feb 5, 2027)</div>
+          <span class="section-badge">● Current Week: Dec 14 – 20, 2026 (v3-5 Screening)</span>
+        </div>
+        <div class="gantt-scroll">
+          <div class="gantt-grid">
+            <div class="g-head-label">Phase / Workstream</div>
+            <div class="g-week-head done"><div class="wk">W1 ✓</div><div class="dt">Dec 5–7</div></div> <div class="g-week-head done"><div class="wk">W2 ✓</div><div class="dt">Dec 8–13</div></div> <div class="g-week-head current"><div class="current-tag">▼ NOW</div><div class="wk">W3</div><div class="dt">Dec 14–20</div></div> <div class="g-week-head"><div class="wk">W4</div><div class="dt">Dec 21–27</div></div> <div class="g-week-head"><div class="wk">W5</div><div class="dt">Dec 28–Jan 3</div></div> <div class="g-week-head"><div class="wk">W6</div><div class="dt">Jan 4–10</div></div> <div class="g-week-head"><div class="wk">W7</div><div class="dt">Jan 11–17</div></div> <div class="g-week-head"><div class="wk">W8</div><div class="dt">Jan 18–25</div></div> <div class="g-week-head"><div class="wk">W9</div><div class="dt">Jan 26–Feb 5</div></div>
+            <div class="g-track-name" style="grid-column:1; grid-row:2;">1. Queries, Corpus &amp; Dedup</div> <div class="g-bar done" style="grid-column:2 / 3; grid-row:2;">v2 Freeze + Q01–Q06 + IC/EC ✓</div> <div class="g-bar done" style="grid-column:3 / 4; grid-row:2;">5 DBs + Dedup 3,695 + PRISMA ✓</div> <div class="g-track-name" style="grid-column:1; grid-row:3;">2. VOSviewer Bibliometrics</div> <div class="g-bar done" style="grid-column:3 / 4; grid-row:3;">3 Thesauri + 9 v3 Maps ✓</div> <div class="g-bar planned" style="grid-column:6 / 7; grid-row:3;">Optional: Included-Set Maps</div> <div class="g-track-name" style="grid-column:1; grid-row:4;">3. Ti/Ab &amp; Full-Text Screening</div> <div class="g-bar done" style="grid-column:4 / 5; grid-row:4;">Pilot 30 + 1st Pass + Triage ✓</div> <div class="g-bar active" style="grid-column:5 / 6; grid-row:4;">Human Adjudication (Dec 24)</div> <div class="g-bar amber" style="grid-column:6 / 9; grid-row:4;">Full-Text Eligibility (Jan 7) + Snowballing (Jan 12)</div> <div class="g-track-name" style="grid-column:1; grid-row:5;">4. Quality, Synthesis &amp; Paper</div> <div class="g-bar done" style="grid-column:4 / 5; grid-row:5;">Sec. 1–3 Draft ✓</div> <div class="g-bar planned" style="grid-column:8 / 9; grid-row:5;">Quality (Jan 15) + Taxonomy (Jan 18)</div> <div class="g-bar navy" style="grid-column:9 / 11; grid-row:5;">Evidence &amp; RQs (Jan 25) &rarr; Manuscript Final (Feb 5)</div>
+          </div>
+        </div>
+        <div class="milestones-bar">
+          <div class="g-head-label">Asana Key Milestones</div>
+          <div class="ms-item done"><span class="ms-diamond"></span><div><div class="ms-title">✓ CORPUS &amp; MAPS v3</div><div class="ms-date">Dec 12 (Done)</div></div></div>
+          <div class="ms-item done"><span class="ms-diamond"></span><div><div class="ms-title">✓ PILOT 30 + 5D PASS</div><div class="ms-date">Dec 15 (Done)</div></div></div>
+          <div class="ms-item amber"><span class="ms-diamond"></span><div><div class="ms-title">TI/AB CLOSURE</div><div class="ms-date">Dec 24 (Active)</div></div></div>
+          <div class="ms-item blue"><span class="ms-diamond"></span><div><div class="ms-title">FULL TEXT + QUALITY</div><div class="ms-date">Jan 7–15, 2027</div></div></div>
+          <div class="ms-item red"><span class="ms-diamond"></span><div><div class="ms-title">FINAL SLR MANUSCRIPT</div><div class="ms-date">Feb 5, 2027</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         TAB 2: CORPUS v3 & PRISMA 2020
+         ================================================================== -->
+    <section class="tab-panel print-break" id="panel-corpus" data-panel="corpus" role="tabpanel">
+      <div class="print-tab-banner">
+        <span>Ph.D. Research Progress · UNAL PLaS · SLR v3 (Updated: Dec 16, 2026)</span>
+        <span>Workstream 1 · Search Strategy v3, Deterministic Deduplication &amp; PRISMA 2020</span>
+      </div>
+
+      <div class="track-hero corpus">
+        <div>
+          <h2>Workstream 1: Search Strategy v3, Deduplication &amp; PRISMA 2020 Accounting</h2>
+          <div class="track-meta-line"><span><strong>Standards:</strong> PRISMA 2020 · PRISMA-S · Kitchenham &amp; Charters · CS2023 · SWEBOK V4 · SFIA</span><span><strong><code>NOT</code> operators:</strong> 0 (preserves interdisciplinary studies)</span><span><strong>Status:</strong> Locked v3 pre-screening corpus</span></div>
+        </div>
+        <span class="rag-pill">● COMPLETED · 0 Parser Errors</span>
+      </div>
+
+      <div class="block grid-4">
+        <div class="stat-tile green"><div class="num">7,938</div><div class="lbl">Records Identified (5 DBs)</div><div class="sub">32 native exports (<code>.bib</code>, <code>.csv</code>, <code>.nbib</code>) · +104.1% vs. v2 (3,890).</div></div>
+        <div class="stat-tile"><div class="num">4,243</div><div class="lbl">Duplicates Removed (53.5%)</div><div class="sub">Rule A DOI: 4,124 · Rule B Title+Year+Author: 96 · Manual: 22 · Fuzzy: 1.</div></div>
+        <div class="stat-tile green"><div class="num">3,695</div><div class="lbl">Unique Records to Screen</div><div class="sub">2.03&times; vs. v2 (1,822) · 1,863 cross-database · 0 pending review pairs.</div></div>
+        <div class="stat-tile amber"><div class="num">6 (0.16%)</div><div class="lbl">Missing Abstract (<code>MANUAL</code>)</div><div class="sub">0 missing title · 0 missing year · 0 authorless false merges · 6 DOIs verified.</div></div>
+      </div>
+
+      <div class="blocks-5">
+        <div class="block-chip"><div class="b-num">Scopus · .bib</div><strong>3,779 raw</strong><span>Field <code>TITLE-ABS-KEY</code> · <strong>989 exclusive</strong> (broadest multidisciplinary index).</span></div>
+        <div class="block-chip"><div class="b-num">Web of Science · .bib</div><strong>2,066 raw</strong><span>Field <code>TS=</code> (Core Collection) · <strong>186 exclusive</strong> · high Scopus overlap.</span></div>
+        <div class="block-chip"><div class="b-num">IEEE Xplore · .csv</div><strong>974 raw</strong><span>Field <code>All Metadata</code> · <strong>368 exclusive</strong> (strong engineering/SE signal).</span></div>
+        <div class="block-chip"><div class="b-num">ACM DL · .bib</div><strong>691 raw</strong><span>Standardized to <strong>Ti+Ab+Kw</strong> (beyond Abstract-only) · <strong>217 exclusive</strong>.</span></div>
+        <div class="block-chip"><div class="b-num">ERIC · .nbib</div><strong>428 raw</strong><span>Default bibliographic fields (Ti/Ab/Descriptors) · <strong>72 exclusive</strong> in education.</span></div>
+      </div>
+
+      <div class="block grid-2">
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge green">DB</span>
+            Database Volume &amp; Exclusive Contribution (v3)
+          </div>
+          <div class="bar-list">
+            <div><div class="bar-row-head"><span class="lbl">Scopus (TITLE-ABS-KEY · 6 files)</span><span class="val">3,779 raw · 989 excl.</span></div><div class="bar-bg"><div class="bar-fill" style="width:100%; background:#1e8e3e;"></div></div><div class="bar-meta">Q01: 2,664 · Q02: 171 · Q03: 80 · Q04: 15 · Q05: 23 · Q06: 826</div></div>
+            <div><div class="bar-row-head"><span class="lbl">Web of Science Core Collection (TS= · 7 files)</span><span class="val">2,066 raw · 186 excl.</span></div><div class="bar-bg"><div class="bar-fill" style="width:54.7%; background:#1a73e8;"></div></div><div class="bar-meta">Q01: 1,422 · Q02: 57 · Q03: 7 · Q04: 4 · Q05: 4 · Q06: 572</div></div>
+            <div><div class="bar-row-head"><span class="lbl">IEEE Xplore (All Metadata · 6 files)</span><span class="val">974 raw · 368 excl.</span></div><div class="bar-bg"><div class="bar-fill" style="width:25.8%; background:#0ea5e9;"></div></div><div class="bar-meta">Q01: 654 · Q02: 44 · Q03: 59 · Q04: 8 · Q05: 41 · Q06: 168 (strong Q03–Q05 coverage)</div></div>
+            <div><div class="bar-row-head"><span class="lbl">ACM Digital Library (Ti+Ab+Kw · 6 files)</span><span class="val">691 raw · 217 excl.</span></div><div class="bar-bg"><div class="bar-fill" style="width:18.3%; background:#f59e0b;"></div></div><div class="bar-meta">Q01: 361 · Q02: 54 · Q03: 42 · Q04: 4 · Q05: 8 · Q06: 222 (up from 422 in v2)</div></div>
+            <div><div class="bar-row-head"><span class="lbl">ERIC (Default Ti/Ab/Desc · 7 files)</span><span class="val">428 raw · 72 excl.</span></div><div class="bar-bg"><div class="bar-fill" style="width:11.3%; background:#8b5cf6;"></div></div><div class="bar-meta">Q01: 323 · Q02: 14 · Q03: 1 · Q04: 0 · Q05: 3 · Q06: 87</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge blue">&Delta;</span>
+            Semantic-ID Sub-Corpus Evolution (v2 &rarr; v3, Pre-Screening Unique)
+          </div>
+          <div class="data-table-wrap">
+            <table class="exec-table">
+              <thead>
+                <tr>
+                  <th>Sub-Corpus</th>
+                  <th class="num">v2</th>
+                  <th class="num">v3</th>
+                  <th class="num">Change</th>
+                  <th>Methodological Upgrade (Dec 3 Review)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><code>ALL</code> (Full corpus)</td><td class="num">1,822</td><td class="num"><strong>3,695</strong></td><td class="num"><span class="badge-chip green">+102.8%</span></td><td>Modern LLMs + uniform Ti/Ab/Kw retrieval</td></tr>
+                <tr><td><code>Q01-CORE</code></td><td class="num">1,695</td><td class="num"><strong>3,464</strong></td><td class="num"><span class="badge-chip green">+104.4%</span></td><td>SRL, cognitive bias, broader university POP</td></tr>
+                <tr><td><code>Q02-INTRO</code></td><td class="num">192</td><td class="num"><strong>196</strong></td><td class="num"><span class="badge-chip slate">+2.1%</span></td><td>Removed debugging &amp; computational thinking</td></tr>
+                <tr><td><code>Q03-SE</code></td><td class="num">72</td><td class="num"><strong>147</strong></td><td class="num"><span class="badge-chip green">+104.2%</span></td><td>Added TDD, testing, maintenance, code quality</td></tr>
+                <tr><td><code>Q04-SWARCH</code></td><td class="num">7</td><td class="num"><strong>23</strong></td><td class="num"><span class="badge-chip blue">+228.6%</span></td><td>Expanded with ECSA/ICSA &amp; SWEBOK V4 terms</td></tr>
+                <tr><td><code>Q05-SOLARCH</code></td><td class="num">30</td><td class="num"><strong>69</strong></td><td class="num"><span class="badge-chip blue">+130.0%</span></td><td>Noise pruned; CS2023/SFIA anchored</td></tr>
+                <tr><td><code>Q03&cup;Q04&cup;Q05</code></td><td class="num">106</td><td class="num"><strong>227</strong></td><td class="num"><span class="badge-chip green">+114.2%</span></td><td>Input for VOS_M05 &amp; VOS_M05b</td></tr>
+                <tr><td><code>Q06-MEASURE</code></td><td class="num">508</td><td class="num"><strong>1,268</strong></td><td class="num"><span class="badge-chip green">+149.6%</span></td><td>Population-unrestricted; 231 outside Q01</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-grid">
+        <div class="callout-box next-corpus"><strong>Verified Data-Hygiene Safeguards:</strong> Fixed v2 RIS <code>KW</code> comma-splitting defect (0 unbalanced-parenthesis tags; 15/15 <code>STEM (...)</code> labels intact), prevented authorless false merges (0 DOI conflicts), and adjudicated all <strong>52 manual duplicate pairs</strong> (26 merged, 26 retained as distinct).</div>
+        <div class="callout-box dep"><strong>PRISMA Unit Separation:</strong> The <code>3,695</code> unique records represent the <em>pre-screening candidate pool</em> (including 19 <code>PY &lt; 2022</code> items and non-GenAI ML records retained under zero-<code>NOT</code> design and filtered during screening).</div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         TAB 3: VOSVIEWER BIBLIOMETRICS v3
+         ================================================================== -->
+    <section class="tab-panel print-break" id="panel-vos" data-panel="vos" role="tabpanel">
+      <div class="print-tab-banner">
+        <span>Ph.D. Research Progress · UNAL PLaS · SLR v3 (Updated: Dec 16, 2026)</span>
+        <span>Workstream 2 · Exploratory VOSviewer v3 Bibliometrics &amp; Construct Landscape</span>
+      </div>
+
+      <div class="track-hero vos">
+        <div>
+          <h2>Workstream 2: VOSviewer v3 Exploratory Bibliometrics (9 Maps &amp; 3 Thesauri)</h2>
+          <div class="track-meta-line"><span><strong>Input:</strong> <code>unique_records.ris</code> (3,695 records)</span><span><strong>Engine:</strong> VOSviewer 1.6.21 (v2-comparable parameters)</span><span><strong>Role:</strong> Pre-screening landscape supporting qualitative synthesis</span></div>
+        </div>
+        <span class="rag-pill">● 9 / 9 MAPS REGENERATED</span>
+      </div>
+
+      <div class="block grid-4">
+        <div class="stat-tile amber"><div class="num">851 KW · 15 Clust.</div><div class="lbl">Global Map <code>VOS_M01</code> (min=5)</div><div class="sub">vs. 489 KW / 10 clusters in v2 · 1,717 noisy MeSH occurrences removed.</div></div>
+        <div class="stat-tile green"><div class="num">2025.59</div><div class="lbl">Temporal Median <code>M02b</code></div><div class="sub">IQR 2025.38–2025.78 · 2026 frontier: metacognitive scaffolding, scales, agents.</div></div>
+        <div class="stat-tile"><div class="num">215 Authors</div><div class="lbl">Connected Co-Authorship <code>M04</code></div><div class="sub">10.75&times; growth (276 authors &ge;3 docs) · global SRL &amp; CER clusters visible.</div></div>
+        <div class="stat-tile warn"><div class="num">3 Thesauri</div><div class="lbl">Single-Pass Curated Closure</div><div class="sub">Keywords v2 (764+42) · Authors v2 (311) · Terms v1 (108+224).</div></div>
+      </div>
+
+      <div class="section-head">
+        <div class="section-title" style="font-size:13.5px;"><span class="section-accent" style="background:#f59e0b;"></span> Key v3 Bibliometric Maps (Click any preview to enlarge)</div>
+        <a style="font-size:11.5px; font-weight:700;" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/vosviewer_analysis/ANALYSIS_v3.md" target="_blank" rel="noopener noreferrer">Open ANALYSIS_v3.md (Repo) &#8599;</a>
+      </div>
+      <div class="vos-gallery">
+        <div class="vos-card"><button type="button" class="vos-thumb-btn" data-zoom="../assets/vos_m01_global_kw.webp" data-caption="VOS_M01: Global Keyword Network v3 (n=3,695 · 851 items · 15 clusters · 0 MeSH noise)"><img src="../assets/vos_m01_global_kw.webp" alt="M01 · Global Keywords" loading="lazy" /></button><div class="vos-card-body"><strong>M01 · Global Keywords</strong><p>851 items · 15 clusters. Clean SRL/offloading, SE/trust-calibration, deskilling, and TAM clusters.</p><a href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/vosviewer_analysis/maps_v3/VOS_M01_KW_All_FullCorpus_min5/VOS_M01_KW_All_FullCorpus_min5.png" target="_blank" rel="noopener noreferrer">High-res PNG (Repo) &#8599;</a></div></div>
+        <div class="vos-card"><button type="button" class="vos-thumb-btn" data-zoom="../assets/vos_m02b_temporal.webp" data-caption="VOS_M02b: Temporal Overlay 2025–2026 (Median 2025.59 · shift toward scaffolding &amp; scale validation)"><img src="../assets/vos_m02b_temporal.webp" alt="M02b · Temporal Overlay (2025–26)" loading="lazy" /></button><div class="vos-card-body"><strong>M02b · Temporal Overlay (2025–26)</strong><p>Trajectory from early adoption/integrity toward <em>metacognitive scaffolding</em> (2026.07) and <em>scale development</em> (2026.00).</p><a href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/vosviewer_analysis/maps_v3/VOS_M02b_KW_Overlay_PubYear_min5_range2025-2026/VOS_M02b_KW_Overlay_PubYear_min5_range2025-2026.png" target="_blank" rel="noopener noreferrer">High-res PNG (Repo) &#8599;</a></div></div>
+        <div class="vos-card"><button type="button" class="vos-thumb-btn" data-zoom="../assets/vos_m05_se_arch.webp" data-caption="VOS_M05: Software Engineering &amp; Architecture Sub-Corpus (n=227 · 280 Ti/Ab terms · 9 clusters)"><img src="../assets/vos_m05_se_arch.webp" alt="M05 · SE &amp; Architecture (n=227)" loading="lazy" /></button><div class="vos-card-body"><strong>M05 · SE &amp; Architecture (n=227)</strong><p>280 terms · 9 clusters separating Copilot/deskilling, agentic reliability, system design, and architecture.</p><a href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/vosviewer_analysis/maps_v3/VOS_M05_Term_SE_Arch_Subcorpus_min3/VOS_M05_Term_SE_Arch_Subcorpus_min3.png" target="_blank" rel="noopener noreferrer">High-res PNG (Repo) &#8599;</a></div></div>
+        <div class="vos-card"><button type="button" class="vos-thumb-btn" data-zoom="../assets/vos_m06_measure.webp" data-caption="VOS_M06: Measurement Instruments Sub-Corpus (n=1,268 · 480 keywords · dedicated Cluster 9 for scale validation)"><img src="../assets/vos_m06_measure.webp" alt="M06 · Measurement Scales (n=1,268)" loading="lazy" /></button><div class="vos-card-body"><strong>M06 · Measurement Scales (n=1,268)</strong><p>480 items · 9 clusters. Distinct Cluster 9 emerges (<code>scale development</code>, <code>ai reliance</code>, <code>scale validation</code>).</p><a href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/vosviewer_analysis/maps_v3/VOS_M06_KW_Measure_Subcorpus_min4/VOS_M06_KW_Measure_Subcorpus_min4.png" target="_blank" rel="noopener noreferrer">High-res PNG (Repo) &#8599;</a></div></div>
+      </div>
+
+      <div class="block grid-2">
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge amber">4C</span>
+            Distinct Visibility Across the 4 Reliance Construct Families (M01 vs. M03)
+          </div>
+          <div class="data-table-wrap">
+            <table class="exec-table">
+              <thead>
+                <tr>
+                  <th>Construct Family</th>
+                  <th>Normalized Label</th>
+                  <th class="num">M01 KW (v2&rarr;v3)</th>
+                  <th class="num">M03 Ti/Ab</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>1. Overreliance &amp; Automation Bias</strong></td><td><code>over-reliance</code></td><td class="num">87 &rarr; <strong>102</strong></td><td class="num"><strong>700</strong>*</td></tr>
+                <tr><td></td><td><code>ai dependence</code> / <code>automation bias</code></td><td class="num">63 / 57</td><td class="num">88 / 86</td></tr>
+                <tr><td><strong>2. Cognitive Offloading</strong></td><td><code>cognitive offloading</code></td><td class="num">121 &rarr; <strong>171</strong></td><td class="num"><strong>290</strong>*</td></tr>
+                <tr><td></td><td><code>metacognitive offloading</code></td><td class="num">5 &rarr; <strong>6</strong></td><td class="num">&lt;15</td></tr>
+                <tr><td><strong>3. Illusion &amp; Calibration</strong></td><td><code>self-regulated learning</code></td><td class="num">59 &rarr; <strong>596</strong></td><td class="num"><strong>574</strong></td></tr>
+                <tr><td></td><td><code>overconfidence</code> / <code>trust calib.</code> / <code>illusion</code></td><td class="num">10 / 18 / 0</td><td class="num">93 / 25 / 32</td></tr>
+                <tr><td><strong>4. Deskilling / Atrophy</strong></td><td><code>deskilling</code></td><td class="num">25 &rarr; <strong>33</strong></td><td class="num"><strong>77</strong></td></tr>
+                <tr><td><strong>Countermeasures</strong></td><td><code>scaffolding</code> / <code>human oversight</code></td><td class="num">89 / 14</td><td class="num">242 / 82</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="font-size:10.6px; color:var(--text-muted); margin-top:7px;">*<code>over-reliance</code> (700) and <code>cognitive offloading</code> (290) act as corpus-wide anchors across all clusters; VOSviewer's top-60% relevance filter drops uniform terms in Pass 2, so Pass-1 corpus counts are always reported alongside map nodes.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge blue">!</span>
+            Descriptive Observations &amp; Methodological Caveats (v3)
+          </div>
+          <ul class="exec-list bullet-slate">
+            <li><strong>Research Communities (<code>M04</code>):</strong> Connected network at <code>min=3</code> bridges international Learning Analytics / SRL groups (Gašević–Fan–Li, Chiu–Xia, Viberg–Baker–Kizilcec, López-Pernas–Saqr) and Computing Education Research teams (Denny–Leinonen–Prather, Ericson–Kazemitabaar).</li>
+            <li><strong>IEEE Initial-Only Author Artifact:</strong> Two clusters in <code>M04</code> reflect IEEE Xplore's initial-only author export format; speculative single-initial merges were deliberately avoided and documented as metadata artifacts.</li>
+            <li><strong>SE &amp; Architecture Metadata Sparsity (<code>M05</code>, <code>n=227</code>):</strong> Abstract terms like <code>architecture</code> (35), <code>system design</code> (12), and <code>system architecture</code> (8) appear more often than exact index keywords (<code>software architecture</code>: 1; <code>solution architecture</code>: 0). <strong>Not a gap claim</strong> prior to full-text synthesis.</li>
+            <li><strong>Post-Screening Option:</strong> Optional bibliometric rerun on the final included primary set is scheduled on Asana (Dec 28) to pair final article figures with qualitative synthesis.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout-grid">
+        <div class="callout-box next-vos"><strong>Reproducible Bibliometric Package:</strong> All 9 v3 maps, 3 single-pass thesauri (<code>keywords_v2</code>, <code>authors_v2</code>, <code>terms_v1</code>), Semantic-ID sub-corpora, and automated prep tests are versioned in commit <code>c1ac08d</code>.</div>
+        <div class="callout-box dep"><strong>Next Optional Step (Dec 28):</strong> Re-run <code>M01/M03/M05/M06</code> restricted exclusively to the adjudicated included set after Ti/Ab closure.</div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         TAB 4: SCREENING, ASANA TASK PROGRESS & RELEVANT DOCUMENTS
+         ================================================================== -->
+    <section class="tab-panel print-break" id="panel-screen" data-panel="screen" role="tabpanel">
+      <div class="print-tab-banner">
+        <span>Ph.D. Research Progress · UNAL PLaS · SLR v3 (Updated: Dec 16, 2026)</span>
+        <span>Workstream 3 · Screening, Asana Task Progress, Decisions D1–D7 &amp; Relevant Documents</span>
+      </div>
+
+      <div class="track-hero screen">
+        <div>
+          <h2>Workstream 3: 5D Screening, Asana Task Progress &amp; Relevant Documents</h2>
+          <div class="track-meta-line"><span><strong>Schema:</strong> <code>v3.0-5D</code> · Prompt <code>v3.1</code> (SHA-256 traceable)</span><span><strong>Auto thresholds:</strong> INCLUDE &ge; 0.80 · EXCLUDE &ge; 0.85</span><span><strong>Asana v3:</strong> 21/30 completed (70%) · 9 active</span></div>
+        </div>
+        <span class="rag-pill amber">● IN ADJUDICATION · Target Dec 24</span>
+      </div>
+
+      <div class="block grid-4">
+        <div class="stat-tile green"><div class="num">&kappa; = 0.634</div><div class="lbl">30-Record Blind Pilot</div><div class="sub">81.5% binary agreement (n=27) · 100% track &amp; subfield agreement on mutually included (9/9).</div></div>
+        <div class="stat-tile"><div class="num">2,660 (72.0%)</div><div class="lbl">Auto-Decided (High Conf.)</div><div class="sub">689 INCLUDE (&ge;0.80) · 1,971 EXCLUDE (&ge;0.85) · 25 deterministic pre-gate.</div></div>
+        <div class="stat-tile warn"><div class="num">1,035 (28.0%)</div><div class="lbl">Human Review Queue</div><div class="sub"><strong>P0: 117</strong> (individual) · <strong>P1: 152</strong> (targeted) · <strong>P2: 766</strong> (policy batch).</div></div>
+        <div class="stat-tile amber"><div class="num">292 / 696 / 122</div><div class="lbl">Provisional: A / B / BR1</div><div class="sub">1,110 first-pass includes (pre-human review; BR1 excluded from primary counts).</div></div>
+      </div>
+
+      <div class="block grid-2">
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge blue">5D</span>
+            First-Pass Automated Ti/Ab Distribution (<code>n = 3,695</code> · Provisional)
+          </div>
+          <div class="bar-list">
+            <div><div class="bar-row-head"><span class="lbl">EXCLUDE — Total (EC3: 1,619 · EC2: 332 · EC6: 245 · EC5: 197 · EC1: 101 · EC4: 6)</span><span class="val">2,500 (67.7%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:100%; background:#64748b;"></div></div><div class="bar-meta">1,971 auto-excluded (&ge;0.85) · 529 low-confidence routed to human audit</div></div>
+            <div><div class="bar-row-head"><span class="lbl">INCLUDE — Track B (<code>IC4b</code>: Scales &amp; Transferable Theory)</span><span class="val">696 (18.8%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:27.8%; background:#f59e0b;"></div></div><div class="bar-meta">88 cross-domain scales + 608 general HCI/education (governed by Decision D1)</div></div>
+            <div><div class="bar-row-head"><span class="lbl">INCLUDE — Track A (<code>IC4a</code>: Computing, SE &amp; Architecture)</span><span class="val">292 (7.9%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:11.7%; background:#1e8e3e;"></div></div><div class="bar-meta">Provisional tags: INTRO_PROG (230), SE_DESIGN (59), SOL_ARCH (2), SW_ARCH (1)</div></div>
+            <div><div class="bar-row-head"><span class="lbl">INCLUDE — Secondary Reviews (<code>BR1</code>, snowballing only)</span><span class="val">122 (3.3%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:4.9%; background:#1a73e8;"></div></div><div class="bar-meta">Tracked separately for backward/forward snowballing &amp; gap comparison</div></div>
+            <div><div class="bar-row-head"><span class="lbl">UNCERTAIN (79) + MANUAL VERIFICATION MISSING ABSTRACT (6)</span><span class="val">85 (2.3%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:3.4%; background:#dc2626;"></div></div><div class="bar-meta">100% routed to mandatory human adjudication · 6 verified DOIs in P0-1</div></div>
+          </div>
+        </div>
+
+        <div class="card tint-amber">
+          <div class="card-title-row">
+            <span class="icon-badge amber">P0–P2</span>
+            Deterministic Human-Queue Triage (<code>n = 1,035</code>) &amp; Policies D1–D7
+          </div>
+          <div class="bar-list">
+            <div><div class="bar-row-head"><span class="lbl">P0 · Individual Critical Review (~70 min)</span><span class="val">117 (11.3%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:15.3%; background:#d97706;"></div></div><div class="bar-meta">P0-1 Missing Abstract DOIs (6) · P0-2 Q04/Q05 Arch (35) · P0-3 Q03 SE/BR4 (30) · P0-4 Track A (46)</div></div>
+            <div><div class="bar-row-head"><span class="lbl">P1 · Targeted Review &amp; False-Exclusion Audit</span><span class="val">152 (14.7%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:19.8%; background:#1a73e8;"></div></div><div class="bar-meta">P1-1 Non-Comp UNCERTAIN (61) · P1-2 Track B Scales (28) · P1-3 BR1 (35) · P1-4 CS Audit (28)</div></div>
+            <div><div class="bar-row-head"><span class="lbl">P2 · Policy-Governed Batch Resolution (D1)</span><span class="val">766 (74.0%)</span></div><div class="bar-bg"><div class="bar-fill" style="width:100%; background:#1e8e3e;"></div></div><div class="bar-meta">P2-1 Low-conf Track B (295) · P2-2 Low-conf EC3 (417) · P2-3 Other EC (54) + 10% audit sample</div></div>
+          </div>
+          <div style="margin-top:11px; padding-top:9px; border-top:1px dashed #fde293; font-size:11.5px; color:#78350f;">
+            <strong>Triage impact:</strong> Locking policies <code>D1–D7</code> concentrates manual scholarly attention on the <strong>117 P0</strong> core thesis candidates while resolving 712 P2 records systematically.
+          </div>
+        </div>
+      </div>
+
+      <div class="block grid-2">
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge green">Asana</span>
+            Asana Task Progress Summary (PII-Free · 21/30 v3 Done · +18 Past 7d · 9 Active)
+          </div>
+          <div class="data-table-wrap">
+            <table class="exec-table">
+              <thead>
+                <tr>
+                  <th>Milestone / Workstream</th>
+                  <th>Target Date</th>
+                  <th>Status</th>
+                  <th>Verified Scope</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>v2 Freeze, Q01–Q06 Revision &amp; IC/EC Lock (3 tasks)</strong></td><td style="white-space:nowrap;">Dec 5–7</td><td><span class="badge-chip green">Done</span></td><td>Baseline tag + curriculum-anchored v3 protocol</td></tr>
+                <tr><td><strong>5-DB Execution, Dedup, Hygiene &amp; PRISMA (9 tasks)</strong></td><td style="white-space:nowrap;">Dec 12</td><td><span class="badge-chip green">Done</span></td><td>7,938 &rarr; 3,695 unique; 52 manual pairs; RIS fix</td></tr>
+                <tr><td><strong>3 Thesauri, Sub-Corpora &amp; 9 VOSviewer Maps (6 tasks)</strong></td><td style="white-space:nowrap;">Dec 12</td><td><span class="badge-chip green">Done</span></td><td>M01–M06 (+ b variants) + v2-vs-v3 brief</td></tr>
+                <tr><td><strong>5D Pipeline, 30-Record Pilot &amp; SLR Sec. 1–3 (3 tasks)</strong></td><td style="white-space:nowrap;">Dec 15</td><td><span class="badge-chip green">Done</span></td><td>&kappa;=0.634 pilot, prompt v3.1, manuscript sync</td></tr>
+                <tr><td><strong>Full Ti/Ab Screening (Human-Overseen)</strong></td><td style="white-space:nowrap;">Dec 24</td><td><span class="badge-chip amber">Active</span></td><td>1st pass done; adjudicating P0/P1 + D1–D7</td></tr>
+                <tr><td><strong>Optional Post-Screening Maps on Included Set</strong></td><td style="white-space:nowrap;">Dec 28</td><td><span class="badge-chip slate">Planned</span></td><td>M01/M03/M05/M06 restricted to included set</td></tr>
+                <tr><td><strong>Full-Text Retrieval &amp; PRISMA Eligibility</strong></td><td style="white-space:nowrap;">Jan 7, 2027</td><td><span class="badge-chip slate">Planned</span></td><td>PDF assessment across Track A, Track B &amp; BR4</td></tr>
+                <tr><td><strong>Backward/Forward Snowballing &amp; Quality Appraisal</strong></td><td style="white-space:nowrap;">Jan 12–15</td><td><span class="badge-chip slate">Planned</span></td><td>Citation chasing + PRISMA Item 11 / RoB</td></tr>
+                <tr><td><strong>Construct Taxonomy, Evidence Matrix &amp; SLR Final</strong></td><td style="white-space:nowrap;">Jan 18–Feb 5</td><td><span class="badge-chip slate">Planned</span></td><td>4-construct synthesis, RQs, journal submission</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title-row">
+            <span class="icon-badge blue">Docs</span>
+            Relevant Research Documents &amp; Reference Standards
+          </div>
+          <div class="doc-link-grid">
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/docs/v3_search_strategy_and_database_query_architecture.md" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>Search Strategy &amp; Query Architecture (v3) &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Complete Q01–Q06 concept blocks and engine-specific strings for all 5 databases.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/docs/v3_study_selection_and_screening_protocol.md" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>Study Selection &amp; Screening Protocol (v3) &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Locked dual-track criteria (IC1–IC4b, EC1–EC6), boundary rules (BR1–BR4), and 5D schema.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/bibtex_deduplicator/output_folder_v3/summary.md" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>PRISMA 2020 &amp; Deduplication Summary &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Reproducible accounting (7,938 &rarr; 3,695), database exclusivity, and overlap matrix.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/vosviewer_analysis/ANALYSIS_v3.md" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>VOSviewer v3 Bibliometric Brief &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">v2-vs-v3 map comparison, construct visibility table, and methodological caveats.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/screening/pilot_30/pilot_30_adjudication_report.md" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>30-Record Pilot Adjudication Report &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Blind human-vs-AI inter-rater metrics (&kappa; = 0.634) and prompt calibration log.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/screening/full_v3/screening_results_ti_ab_manifest.json" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>Full-Corpus 5D Screening Manifest (JSON) &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Auditable counts across decisions, tracks, subfields, constructs, and human queue.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/screening/full_v3/advisor_triage_summary.json" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>Advisor Triage Summary D1–D7 (JSON) &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Deterministic breakdown of the 1,035-record human queue across P0/P1/P2 and policies D1–D7.</span></a>
+            <a class="doc-link-card" href="https://github.com/roger8849/ai-illusion-of-competence/blob/v3-baseline/screening/full_v3/human_review_queue_triaged.csv" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>Triaged Human Review Queue (CSV) &#8599;</strong><span class="badge-chip blue">Repo · Collab</span></div><span class="desc">Prioritized 1,035-row adjudication worksheet with sub-corpus provenance, DOIs, and actions.</span></a>
+            <a class="doc-link-card pub" href="https://www.prisma-statement.org/" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>PRISMA 2020 Reporting Guidelines &#8599;</strong><span class="badge-chip green">Public Standard</span></div><span class="desc">Transparent systematic review identification, screening, and eligibility reporting standard.</span></a>
+            <a class="doc-link-card pub" href="https://csed.acm.org/" target="_blank" rel="noopener noreferrer"><div class="doc-link-head"><strong>ACM/IEEE CS2023 &amp; IEEE SWEBOK V4 &#8599;</strong><span class="badge-chip green">Public Standard</span></div><span class="desc">Curricular vocabulary anchors governing computing and software architecture query blocks.</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-grid">
+        <div class="callout-box next-screen"><strong>Next Immediate Actions:</strong> Confirm policies <code>D1–D7</code> at the next advisory review &rarr; Complete <code>P0</code> (117) and <code>P1</code> (152) human adjudication &rarr; Freeze final Ti/Ab PRISMA counts by <strong>Dec 24, 2026</strong> &rarr; Begin full-text eligibility retrieval in early January 2027.</div>
+        <div class="callout-box dep"><strong>Repository &amp; Privacy Note:</strong> The code/data repository (<code>ai-illusion-of-competence</code>) is private to research collaborators. This page publishes only summarized, PII-free research metrics.</div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="exec-footer">
+      <div class="footer-brand">
+        <span>Roger Ramírez Espejo · Ph.D. in Engineering (Systems &amp; Computing) · Universidad Nacional de Colombia · PLaS</span>
+      </div>
+      <div>
+        SLR v3 Public Summary · Last Review: Dec 3, 2026 · Updated: Dec 16, 2026 ·
+        <a href="https://rapejo.com/" target="_blank" rel="noopener noreferrer">rapejo.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox no-print" id="mapLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxTitle">VOSviewer Map v3</span>
+        <button type="button" class="lightbox-close" id="lightboxClose">Close &#10005;</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="Enlarged VOSviewer map preview" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('#primaryTabs .nav-tab');
+      var panels = document.querySelectorAll('.tab-panel');
+      var jumpBtns = document.querySelectorAll('[data-jump]');
+      var validTabs = { exec: true, corpus: true, vos: true, screen: true };
+
+      function switchTab(tabId, updateHash) {
+        if (!validTabs[tabId]) return;
+        tabs.forEach(function (btn) {
+          var isMatch = btn.getAttribute('data-tab') === tabId;
+          btn.classList.toggle('active', isMatch);
+          btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+        panels.forEach(function (panel) {
+          panel.classList.toggle('active', panel.getAttribute('data-panel') === tabId);
+        });
+        if (updateHash) {
+          try { history.replaceState(null, '', '#' + tabId); } catch (e) {}
+        }
+      }
+
+      tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-tab'), true);
+        });
+      });
+
+      jumpBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-jump'), true);
+          try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+        });
+      });
+
+      var initialHash = (window.location.hash || '').replace('#', '');
+      if (validTabs[initialHash]) {
+        switchTab(initialHash, false);
+      }
+
+      // Preserve active tab hash when switching languages
+      document.querySelectorAll('.lang-pill[href]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (link.classList.contains('is-current')) return;
+          var h = window.location.hash;
+          var base = link.getAttribute('href');
+          if (h && base && base.indexOf('#') === -1) {
+            link.setAttribute('href', base + h);
+          }
+        });
+      });
+
+      // VOSviewer Map Lightbox
+      var lightbox = document.getElementById('mapLightbox');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lightboxTitle = document.getElementById('lightboxTitle');
+      var lightboxClose = document.getElementById('lightboxClose');
+
+      document.querySelectorAll('[data-zoom]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          lightboxImg.src = btn.getAttribute('data-zoom');
+          lightboxTitle.textContent = btn.getAttribute('data-caption') || 'VOSviewer Map v3';
+          lightbox.classList.add('open');
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        lightboxImg.src = '';
+      }
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+      });
+    })();
+
+  </script>
+</body>
+</html>
